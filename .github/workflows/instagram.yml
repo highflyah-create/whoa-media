@@ -1,0 +1,45 @@
+# Publishes Whoa HQ's queued Instagram carousels at 09:00, 13:00, 17:00 and 21:00 UK time.
+# GitHub's clock is UTC and the UK moves its clocks, so it wakes at both possible UTC hours.
+# The script only publishes posts whose time has come, so the extra wake-ups do nothing.
+name: Instagram
+
+on:
+  schedule:
+    - cron: "2 8,9,12,13,16,17,20,21 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: create the containers and wait for FINISHED, but do not publish"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Publish due posts
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PAGE_ID: ${{ secrets.PAGE_ID }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python ig_publish.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
+      - name: Save the queue and remove old images
+        if: always() && !(github.event_name == 'workflow_dispatch' && inputs.dry_run)
+        run: |
+          git config user.name "Whoa HQ Instagram"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Instagram: update queue" && git push)
