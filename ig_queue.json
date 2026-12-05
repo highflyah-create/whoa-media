@@ -81,38 +81,6 @@
  ],
  "bank": [
   {
-   "id": "bank-271",
-   "caption": "The palace forms a vast and complex set of courtyards and buildings designed to keep architectural harmony. Its permanent chapel was built from 1699 to 1710. Could you live somewhere this grand? 👇\n\n#PalaceOfVersailles #science #didyouknow #whoahq",
-   "images": [
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-271/slide1.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-271/slide2.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-271/slide3.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-271/slide4.jpg"
-   ],
-   "paths": [
-    "media/bank-271/slide1.jpg",
-    "media/bank-271/slide2.jpg",
-    "media/bank-271/slide3.jpg",
-    "media/bank-271/slide4.jpg"
-   ],
-   "status": "bank",
-   "title": "Palace of Versailles",
-   "db": 271
-  },
-  {
-   "id": "bank-201",
-   "caption": "In 2013 organisers switched to a lightweight foam version for safety reasons, but a real cheese wheel returned the following year. Competitors now come from a wide range of countries. Would you chase a cheese down a hill? 👇\n\n#weirdfacts #didyouknow #whoahq",
-   "images": [
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-201/slide1.jpg"
-   ],
-   "paths": [
-    "media/bank-201/slide1.jpg"
-   ],
-   "status": "bank",
-   "title": "Cooper's Hill Cheese-Rolling and Wake",
-   "db": 201
-  },
-  {
    "id": "bank-203",
    "caption": "The coins circulated among collectors for several years before the Secret Service became aware of them, and an official investigation began in March 1944. Should people be allowed to own these coins? 👇\n\n#1933DoubleEagle #money #history #whoahq",
    "images": [
