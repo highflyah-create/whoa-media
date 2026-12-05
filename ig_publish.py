@@ -4,14 +4,21 @@ Standard library only. Secrets come from GitHub Actions secrets as environment v
   python ig_publish.py            publish every post that is due
   python ig_publish.py --dry-run  do everything except the final media_publish call (containers made, status FINISHED)
   python ig_publish.py --health   only check that today's 09:00 post went out
+
+Backup bank (fix round 3): ig_queue.json also holds a few finished backup posts. If a posting time comes and its queued
+post is missing, failed after its retries, or was removed on Facebook, the next backup post goes out instead.
 """
 import datetime as dt, json, os, pathlib, sys, time, urllib.error, urllib.parse, urllib.request
+from zoneinfo import ZoneInfo
 
 GRAPH = "https://graph.facebook.com/" + os.environ.get("GRAPH_VERSION", "v26.0")
 HERE = pathlib.Path(__file__).resolve().parent
 QUEUE = HERE / "ig_queue.json"
 RETRIES, RETRY_WAIT = 2, 300           # retry twice, 5 minutes apart
 KEEP_HOURS = 48                        # images are deleted this long after they publish
+MISSING_WINDOW = 90                    # minutes after a posting time in which a missing post is replaced from the bank
+UK = ZoneInfo("Europe/London")
+DEFAULT_TIMES = ["09:00", "13:00", "17:00", "21:00"]
 sleep = time.sleep                     # replaced in tests
 
 
@@ -92,14 +99,72 @@ def publish_one(e, dry):
     return call("POST", f"{ig}/media_publish", creation_id=cid)["id"]
 
 
+def with_retries(e, dry):
+    """publish_one, retried twice, 5 minutes apart. Returns (media id or None, last error)."""
+    err = None
+    for attempt in range(RETRIES + 1):
+        try: return publish_one(e, dry), None
+        except Exception as x:
+            err = x; print(f"{e['id']}: attempt {attempt + 1} failed: {x}")
+            if attempt < RETRIES: sleep(RETRY_WAIT)
+    return None, err
+
+
+def load():
+    """The queue file: {"times", "posts", "bank"}. An older plain list is read as posts with no bank."""
+    q = json.loads(QUEUE.read_text(encoding="utf-8")) if QUEUE.exists() else {}
+    if isinstance(q, list): q = {"posts": q}
+    q.setdefault("posts", []); q.setdefault("bank", []); q.setdefault("times", DEFAULT_TIMES)
+    return q
+
+
+def entries(q):
+    """Every post that has a posting time: queued posts and backup posts already used."""
+    if isinstance(q, list): return q
+    return q.get("posts", []) + [b for b in q.get("bank", []) if b.get("publish_at")]
+
+
 def due(q, now):
-    return [e for e in q if e.get("status") == "pending" and dt.datetime.fromisoformat(e["publish_at"]) <= now]
+    return [e for e in (q["posts"] if isinstance(q, dict) else q) if e.get("status") == "pending" and dt.datetime.fromisoformat(e["publish_at"]) <= now]
+
+
+def slot_times(q, now):
+    """Today's posting times (UK) as UTC datetimes."""
+    d = now.astimezone(UK).date()
+    out = []
+    for t in q.get("times") or DEFAULT_TIMES:
+        h, m = map(int, t.split(":"))
+        out.append(dt.datetime(d.year, d.month, d.day, h, m, tzinfo=UK).astimezone(dt.timezone.utc))
+    return out
+
+
+def missing_slots(q, now):
+    """Posting times that have come in the last 90 minutes with nothing queued, published or replaced for them."""
+    out = []
+    for t in slot_times(q, now):
+        if not (t <= now < t + dt.timedelta(minutes=MISSING_WINDOW)): continue
+        near = [e for e in entries(q) if abs(dt.datetime.fromisoformat(e["publish_at"]) - t) <= dt.timedelta(minutes=30)]
+        if not near: out.append(t)            # a queued post that failed was already handed to the bank above
+    return out
+
+
+def from_bank(q, slot, why, dry, now):
+    """Publish the next unused backup post for this posting time. Returns a problem string, or None if it went out."""
+    for b in q["bank"]:
+        if b.get("status") != "bank": continue
+        print(f"{slot:%H:%M} UTC: {why}, so backup post {b['id']} goes out instead")
+        mid, err = with_retries(b, dry)
+        if mid:
+            if not dry: b.update(status="published", media_id=mid, publish_at=slot.isoformat(), published_at=now.isoformat(), used_for=why)
+            return None
+        if not dry: b.update(status="failed", error=str(err)[:300])
+    return f"{slot:%H:%M} UTC: {why}, and no backup post could go out"
 
 
 def cleanup(q, now):
     """Delete each post's images 48 hours after it published. Returns the files removed."""
     gone = []
-    for e in q:
+    for e in (q["posts"] + q["bank"] if isinstance(q, dict) else q):
         t = e.get("published_at")
         if t and e.get("status") in ("published", "skipped") and not e.get("cleaned") and now - dt.datetime.fromisoformat(t) >= dt.timedelta(hours=KEEP_HOURS):
             for p in e.get("paths", []):
@@ -113,52 +178,55 @@ def cleanup(q, now):
 
 def run(dry=False, now=None, only=None):
     now = now or dt.datetime.now(dt.timezone.utc)
-    q = json.loads(QUEUE.read_text(encoding="utf-8")) if QUEUE.exists() else []
-    todo = [e for e in q if e["id"] == only] if only else due(q, now)
-    if dry and not todo: todo = [e for e in q if e.get("status") in ("pending", "dry-run")][:1]
+    q = load()
+    todo = [e for e in q["posts"] if e["id"] == only] if only else due(q, now)
+    if dry and not todo: todo = [e for e in q["posts"] if e.get("status") in ("pending", "dry-run")][:1]
     problems = []
     for e in todo:
+        slot = dt.datetime.fromisoformat(e["publish_at"])
         if not fb_still_there(e["fb_post_id"]):
             print(f"{e['id']}: Facebook post was removed, so it is skipped on Instagram too")
             if not dry: e.update(status="skipped", published_at=now.isoformat())
+            p = from_bank(q, slot, "its post was removed on Facebook", dry, now)
+            if p: problems.append(p)
             continue
-        for attempt in range(RETRIES + 1):
-            try:
-                mid = publish_one(e, dry)
-                print(f"{e['id']}: {'containers ready, status FINISHED (dry run, not published)' if dry else 'published as ' + mid}")
-                if not dry: e.update(status="published", media_id=mid, published_at=now.isoformat())
-                break
-            except Exception as x:
-                print(f"{e['id']}: attempt {attempt + 1} failed: {x}")
-                if attempt < RETRIES: sleep(RETRY_WAIT)
-                else:
-                    problems.append(f"{e.get('title', e['id'])}: {x}")
-                    if not dry: e.update(status="failed", error=str(x)[:300])
+        mid, err = with_retries(e, dry)
+        if mid:
+            print(f"{e['id']}: {'containers ready, status FINISHED (dry run, not published)' if dry else 'published as ' + mid}")
+            if not dry: e.update(status="published", media_id=mid, published_at=now.isoformat())
+        else:
+            if not dry: e.update(status="failed", error=str(err)[:300])
+            p = from_bank(q, slot, f"{e.get('title', e['id'])} failed ({err})", dry, now)
+            if p: problems.append(p)
+    if not only:
+        for slot in missing_slots(q, now):
+            p = from_bank(q, slot, "nothing was queued for this time", dry, now)
+            if p: problems.append(p)
     gone = [] if dry else cleanup(q, now)
     if not dry: QUEUE.write_text(json.dumps(q, indent=1, ensure_ascii=False), encoding="utf-8")
-    if problems: alert("Whoa HQ: Instagram post failed", "; ".join(problems)[:900])
-    print(f"done: {len(todo)} due, {len(problems)} failed, {len(gone)} old images deleted")
+    if problems: alert("Whoa HQ: Instagram post failed", ("; ".join(problems) + ". Already tried: 2 retries 5 minutes apart, then the backup bank.")[:900])
+    print(f"done: {len(todo)} due, {len(problems)} problems, {len(gone)} old images deleted")
     return problems
 
 
 def health(now=None):
-    """Did today's 09:00 UK post go out? (Called by the 12:40 health check on the PC, and usable here too.)"""
-    now = now or dt.datetime.now(dt.timezone.utc)
-    q = json.loads(QUEUE.read_text(encoding="utf-8")) if QUEUE.exists() else []
-    return morning_ok(q, now)
+    """Did today's 09:00 UK post go out? (Called by the PC's health check, and usable here too.)"""
+    return morning_ok(load(), now or dt.datetime.now(dt.timezone.utc))
 
 
 def morning_ok(q, now):
     """True/False for today's first post, or None when nothing was queued for this morning."""
-    first = [e for e in q if e["publish_at"][:10] == now.date().isoformat() and e["publish_at"] <= now.isoformat()]
+    first = [e for e in entries(q) if e["publish_at"][:10] == now.date().isoformat() and e["publish_at"] <= now.isoformat()]
     if not first: return None
     e = min(first, key=lambda e: e["publish_at"])
-    return e.get("status") in ("published", "skipped")
+    if e.get("status") == "published": return True
+    # removed on Facebook or failed: fine only if a backup post went out for that time instead
+    return any(b.get("status") == "published" and b.get("publish_at") == e["publish_at"] for b in entries(q))
 
 
 if __name__ == "__main__":
     if "--health" in sys.argv:
         ok = health(); print({None: "nothing queued this morning", True: "morning post went out", False: "morning post did NOT go out"}[ok])
-        if ok is False: alert("Whoa HQ: Instagram morning post missing", "Today's first Instagram post has not published."); sys.exit(1)
-        sys.exit(0)
+        if ok is False: alert("Whoa HQ: Instagram morning post missing", "Today's first Instagram post has not published.")
+        sys.exit(1 if ok is False else 0)
     sys.exit(1 if run(dry="--dry-run" in sys.argv) else 0)
