@@ -79,21 +79,7 @@
    "uk_time": "Sun 06 Dec 21:00"
   }
  ],
- "bank": [
-  {
-   "id": "bank-203",
-   "caption": "The coins circulated among collectors for several years before the Secret Service became aware of them, and an official investigation began in March 1944. Should people be allowed to own these coins? 👇\n\n#1933DoubleEagle #money #history #whoahq",
-   "images": [
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-203/slide1.jpg"
-   ],
-   "paths": [
-    "media/bank-203/slide1.jpg"
-   ],
-   "status": "bank",
-   "title": "1933 double eagle",
-   "db": 203
-  }
- ],
+ "bank": [],
  "times": [
   "09:00",
   "13:00",
