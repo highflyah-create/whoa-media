@@ -90,13 +90,35 @@ def publish_one(e, dry):
     if len(e["images"]) == 1:
         cid = call("POST", f"{ig}/media", image_url=e["images"][0], caption=e["caption"])["id"]
     else:
-        kids = [call("POST", f"{ig}/media", image_url=u, is_carousel_item="true")["id"] for u in e["images"][:10]]
-        for k in kids: wait_finished(k)
-        cid = call("POST", f"{ig}/media", media_type="CAROUSEL", children=",".join(kids), caption=e["caption"])["id"]
+        # fix round 5: read the carousel back before publishing: it must hold one image per slide. On a mismatch, build
+        # it again once; if it still does not match, fail, so the retries and then the backup bank take over.
+        want = len(e["images"][:10])
+        for build in (1, 2):
+            kids = [call("POST", f"{ig}/media", image_url=u, is_carousel_item="true")["id"] for u in e["images"][:10]]
+            for k in kids: wait_finished(k)
+            cid = call("POST", f"{ig}/media", media_type="CAROUSEL", children=",".join(kids), caption=e["caption"])["id"]
+            got = count_children(cid)
+            if got is None or got == want: break          # None: the API does not show a container's children; checked after publishing
+            print(f"{e['id']}: carousel container holds {got} of {want} images (build {build})")
+        else: raise GraphError(f"read-back: the carousel holds {got} images, not {want}")
     wait_finished(cid)
     e["container"] = cid
     if dry: return "dry-run"
-    return call("POST", f"{ig}/media_publish", creation_id=cid)["id"]
+    mid = call("POST", f"{ig}/media_publish", creation_id=cid)["id"]
+    if len(e["images"]) > 1:
+        got = count_children(mid)
+        e["readback"] = {"images": got, "want": len(e["images"][:10])}
+        if got is not None and got != len(e["images"][:10]): e["readback_error"] = f"published carousel holds {got} of {len(e['images'][:10])} images"
+    return mid
+
+
+def count_children(media_id):
+    """Fix round 5: how many images a carousel (container or published post) holds, or None if it cannot be read.
+    A read failure never stops a post: the check only acts on a count it could read."""
+    try: j = call("GET", media_id, fields="children{id}")
+    except GraphError as x:
+        print(f"{media_id}: could not read its images back ({x})"); return None
+    return len((j.get("children") or {}).get("data") or [])
 
 
 def with_retries(e, dry):
@@ -194,6 +216,7 @@ def run(dry=False, now=None, only=None):
         if mid:
             print(f"{e['id']}: {'containers ready, status FINISHED (dry run, not published)' if dry else 'published as ' + mid}")
             if not dry: e.update(status="published", media_id=mid, published_at=now.isoformat())
+            if e.get("readback_error"): problems.append(f"{e.get('title', e['id'])}: {e['readback_error']} (Instagram cannot delete it through the API; check it by hand)")
         else:
             if not dry: e.update(status="failed", error=str(err)[:300])
             p = from_bank(q, slot, f"{e.get('title', e['id'])} failed ({err})", dry, now)
