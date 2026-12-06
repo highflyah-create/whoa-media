@@ -43,12 +43,20 @@
     "media/20261206-1700-281/slide2.jpg",
     "media/20261206-1700-281/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "LNER Class A4 4468 Mallard",
    "db": 281,
    "fb_post_id": "1410429232164439_122096279079577392",
    "publish_at": "2026-12-06T17:00:00+00:00",
-   "uk_time": "Sun 06 Dec 17:00"
+   "uk_time": "Sun 06 Dec 17:00",
+   "container": "17906911659395208",
+   "readback": {
+    "images": 3,
+    "want": 3
+   },
+   "media_id": "18031380533696955",
+   "published_at": "2026-12-06T17:00:08.859831+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261206-2100-201",
