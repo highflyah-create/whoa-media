@@ -67,12 +67,15 @@
    "paths": [
     "media/20261206-0900-167/slide1.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "I Am Artemis: Patricia Ortiz",
    "db": 167,
    "fb_post_id": "1410429232164439_122096453349577392",
    "publish_at": "2026-12-06T09:00:00+00:00",
-   "uk_time": "Sun 06 Dec 09:00"
+   "uk_time": "Sun 06 Dec 09:00",
+   "container": "17906817312395208",
+   "media_id": "18078354998673036",
+   "published_at": "2026-12-06T10:16:13.192029+00:00"
   }
  ],
  "bank": [],
