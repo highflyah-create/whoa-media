@@ -206,7 +206,8 @@ def run(dry=False, now=None, only=None):
     problems = []
     for e in todo:
         slot = dt.datetime.fromisoformat(e["publish_at"])
-        if not fb_still_there(e["fb_post_id"]):
+        # a post deleted from Facebook only, on the dashboard, has no fb_post_id any more: it still goes out here
+        if e.get("fb_post_id") and not fb_still_there(e["fb_post_id"]):
             print(f"{e['id']}: Facebook post was removed, so it is skipped on Instagram too")
             if not dry: e.update(status="skipped", published_at=now.isoformat())
             p = from_bank(q, slot, "its post was removed on Facebook", dry, now)
