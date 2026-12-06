@@ -15,12 +15,20 @@
     "media/20261206-1300-232/slide3.jpg",
     "media/20261206-1300-232/slide4.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Giant panda",
    "db": 232,
    "fb_post_id": "1410429232164439_122096278725577392",
    "publish_at": "2026-12-06T13:00:00+00:00",
-   "uk_time": "Sun 06 Dec 13:00"
+   "uk_time": "Sun 06 Dec 13:00",
+   "container": "17906853864395208",
+   "readback": {
+    "images": 4,
+    "want": 4
+   },
+   "media_id": "18163531111509427",
+   "published_at": "2026-12-06T13:00:08.940625+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261206-1700-281",
