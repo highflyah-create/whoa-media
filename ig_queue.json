@@ -67,12 +67,16 @@
    "paths": [
     "media/20261206-2100-201/slide1.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Cooper's Hill Cheese-Rolling and Wake",
    "db": 201,
    "fb_post_id": "1410429232164439_122096311917577392",
    "publish_at": "2026-12-06T21:00:00+00:00",
-   "uk_time": "Sun 06 Dec 21:00"
+   "uk_time": "Sun 06 Dec 21:00",
+   "container": "17906960733395208",
+   "media_id": "18127254235936048",
+   "published_at": "2026-12-06T21:00:09.565302+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261206-0900-167",
