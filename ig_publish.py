@@ -8,7 +8,7 @@ Standard library only. Secrets come from GitHub Actions secrets as environment v
 Backup bank (fix round 3): ig_queue.json also holds a few finished backup posts. If a posting time comes and its queued
 post is missing, failed after its retries, or was removed on Facebook, the next backup post goes out instead.
 """
-import datetime as dt, json, os, pathlib, sys, time, urllib.error, urllib.parse, urllib.request
+import datetime as dt, json, os, pathlib, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
 
 GRAPH = "https://graph.facebook.com/" + os.environ.get("GRAPH_VERSION", "v26.0")
@@ -17,6 +17,8 @@ QUEUE = HERE / "ig_queue.json"
 RETRIES, RETRY_WAIT = 2, 300           # retry twice, 5 minutes apart
 KEEP_HOURS = 48                        # images are deleted this long after they publish
 MISSING_WINDOW = 90                    # minutes after a posting time in which a missing post is replaced from the bank
+CLAIM_MINUTES = 20                     # fix round 7: the PC's "publishing" claim on a post; older than this, it is treated as pending
+DEDUPE_HOURS = 72                      # a post already on Instagram with the same caption this recently is never posted again
 UK = ZoneInfo("Europe/London")
 DEFAULT_TIMES = ["09:00", "13:00", "17:00", "21:00"]
 sleep = time.sleep                     # replaced in tests
@@ -146,8 +148,61 @@ def entries(q):
     return q.get("posts", []) + [b for b in q.get("bank", []) if b.get("publish_at")]
 
 
+def claimable(e, now):
+    """Pending, or claimed by the PC's fallback so long ago that the PC must have stopped (fix round 7)."""
+    if e.get("status") == "pending": return True
+    if e.get("status") == "publishing" and e.get("claimed_at"):
+        return now - dt.datetime.fromisoformat(e["claimed_at"]) > dt.timedelta(minutes=CLAIM_MINUTES)
+    return False
+
+
 def due(q, now):
-    return [e for e in (q["posts"] if isinstance(q, dict) else q) if e.get("status") == "pending" and dt.datetime.fromisoformat(e["publish_at"]) <= now]
+    return [e for e in (q["posts"] if isinstance(q, dict) else q) if claimable(e, now) and dt.datetime.fromisoformat(e["publish_at"]) <= now]
+
+
+def fresh_entry(e):
+    """Fix round 7: the entry as it is on GitHub right now. A run's checkout can be minutes old, and the PC (or another
+    run) may have published or claimed the post since. None if it cannot be read (then the other guards still hold)."""
+    try:
+        subprocess.run(["git", "-C", str(HERE), "fetch", "-q", "origin", "main"], capture_output=True, timeout=60, check=True)
+        r = subprocess.run(["git", "-C", str(HERE), "show", "origin/main:ig_queue.json"], capture_output=True, timeout=30, check=True)
+        q = json.loads(r.stdout.decode("utf-8"))
+    except Exception: return None
+    q = q if isinstance(q, list) else q.get("posts", []) + q.get("bank", [])
+    return next((x for x in q if x.get("id") == e["id"]), None)
+
+
+def already_published(e):
+    """Fix round 7: the media id if Instagram already shows a post with this caption from the last 72 hours, else None.
+    The last guard against posting the same thing twice, whoever published it."""
+    try: r = call("GET", f"{os.environ['IG_USER_ID']}/media", fields="id,caption,timestamp", limit=25)
+    except GraphError as x:
+        print(f"could not read recent Instagram posts ({x})"); return None
+    now = dt.datetime.now(dt.timezone.utc)
+    for m in r.get("data", []):
+        ts = m.get("timestamp")
+        if ts:
+            try:
+                if now - dt.datetime.strptime(ts, "%Y-%m-%dT%H:%M:%S%z") > dt.timedelta(hours=DEDUPE_HOURS): continue
+            except ValueError: pass
+        if (m.get("caption") or "").strip() == (e.get("caption") or "").strip(): return m["id"]
+    return None
+
+
+def still_due(e, now):
+    """Fix round 7: re-check just before publishing. Returns None to go ahead, or why it is skipped (and the entry is
+    updated to match: published by someone else, or already on Instagram)."""
+    f = fresh_entry(e)
+    mine = f is not None and f.get("status") == "publishing" and f.get("claimed_by") and f.get("claimed_by") == os.environ.get("PUBLISHED_BY")
+    if f is not None and not claimable(f, now) and not mine:
+        for k in ("status", "media_id", "published_at", "published_by", "claimed_at", "claimed_by", "error"):
+            if k in f: e[k] = f[k]
+        return f"now '{f.get('status')}' on GitHub"
+    mid = already_published(e)
+    if mid:
+        e.update(status="published", media_id=mid, published_at=e.get("published_at") or now.isoformat(), note="found already on Instagram; not posted again")
+        return "already on Instagram"
+    return None
 
 
 def slot_times(q, now):
@@ -213,10 +268,13 @@ def run(dry=False, now=None, only=None):
             p = from_bank(q, slot, "its post was removed on Facebook", dry, now)
             if p: problems.append(p)
             continue
+        if not dry:
+            why = still_due(e, now)
+            if why: print(f"{e['id']}: skipped, {why}"); continue
         mid, err = with_retries(e, dry)
         if mid:
             print(f"{e['id']}: {'containers ready, status FINISHED (dry run, not published)' if dry else 'published as ' + mid}")
-            if not dry: e.update(status="published", media_id=mid, published_at=now.isoformat())
+            if not dry: e.update(status="published", media_id=mid, published_at=now.isoformat(), published_by=os.environ.get("PUBLISHED_BY", "github"))
             if e.get("readback_error"): problems.append(f"{e.get('title', e['id'])}: {e['readback_error']} (Instagram cannot delete it through the API; check it by hand)")
         else:
             if not dry: e.update(status="failed", error=str(err)[:300])

@@ -42,4 +42,12 @@ jobs:
           git config user.name "Whoa HQ Instagram"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || (git commit -m "Instagram: update queue" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Instagram: update queue"
+          # fix round 7: the PC may have pushed meanwhile (a claim, or a post it published itself). Rebase onto it,
+          # keeping this run's changes where both touched the same lines, and try again a few times.
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 10
+          done
+          exit 1
