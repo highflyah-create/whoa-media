@@ -126,12 +126,16 @@
    "paths": [
     "media/20261207-1300-478/slide1.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Hang Sơn Đoòng",
    "db": 478,
    "fb_post_id": "1410429232164439_122097238641577392",
    "publish_at": "2026-12-07T13:00:00+00:00",
-   "uk_time": "Mon 07 Dec 13:00"
+   "uk_time": "Mon 07 Dec 13:00",
+   "container": "17907112137395208",
+   "media_id": "18662134582043773",
+   "published_at": "2026-12-07T13:00:15.937463+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261207-1700-543",
