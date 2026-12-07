@@ -146,12 +146,16 @@
    "paths": [
     "media/20261207-1700-543/slide1.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Shanghai maglev train",
    "db": 543,
    "fb_post_id": "1410429232164439_122097277617577392",
    "publish_at": "2026-12-07T17:00:00+00:00",
-   "uk_time": "Mon 07 Dec 17:00"
+   "uk_time": "Mon 07 Dec 17:00",
+   "container": "17907170667395208",
+   "media_id": "18389393863232601",
+   "published_at": "2026-12-07T17:00:13.287466+00:00",
+   "published_by": "github"
   }
  ],
  "bank": [],
