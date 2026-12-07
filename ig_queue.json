@@ -106,12 +106,16 @@
    "paths": [
     "media/20261207-0900-454/slide1.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Great Wall of China",
    "db": 454,
    "fb_post_id": "1410429232164439_122097232581577392",
    "publish_at": "2026-12-07T09:00:00+00:00",
-   "uk_time": "Mon 07 Dec 09:00"
+   "uk_time": "Mon 07 Dec 09:00",
+   "container": "17907069366395208",
+   "media_id": "18604403854065724",
+   "published_at": "2026-12-07T09:00:17.786973+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261207-1300-478",
