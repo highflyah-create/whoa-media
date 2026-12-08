@@ -166,12 +166,16 @@
    "paths": [
     "media/20261208-0900-581/slide1.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "A Greener Anatahan",
    "db": 581,
    "fb_post_id": "1410429232164439_122097904401577392",
    "publish_at": "2026-12-08T09:00:00+00:00",
-   "uk_time": "Tue 08 Dec 09:00"
+   "uk_time": "Tue 08 Dec 09:00",
+   "container": "17907346476395208",
+   "media_id": "17956818504342021",
+   "published_at": "2026-12-08T09:00:12.227808+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261208-1300-594",
