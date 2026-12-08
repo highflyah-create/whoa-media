@@ -78,7 +78,8 @@
    "container": "17906960733395208",
    "media_id": "18127254235936048",
    "published_at": "2026-12-06T21:00:09.565302+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-08T21:00:11.313990+00:00"
   },
   {
    "id": "20261206-0900-167",
@@ -229,12 +230,16 @@
    "paths": [
     "media/20261208-2100-595/slide1.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "1915 Çanakkale Bridge",
    "db": 595,
    "fb_post_id": "1410429232164439_122098125627577392",
    "publish_at": "2026-12-08T21:00:00+00:00",
-   "uk_time": "Tue 08 Dec 21:00"
+   "uk_time": "Tue 08 Dec 21:00",
+   "container": "17907486708395208",
+   "media_id": "17916845010489747",
+   "published_at": "2026-12-08T21:00:11.313990+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261209-0900-649",
