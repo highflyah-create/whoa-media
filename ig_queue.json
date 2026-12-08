@@ -172,9 +172,71 @@
    "fb_post_id": "1410429232164439_122097904401577392",
    "publish_at": "2026-12-08T09:00:00+00:00",
    "uk_time": "Tue 08 Dec 09:00"
+  },
+  {
+   "id": "20261208-1300-594",
+   "caption": "A pretty floating plant became a pest on Lake Victoria.\n\nWater hyacinth is native to South America and reproduces fast through runners. It was introduced to the lake area in the 1980s.\n\nShould invasive plants be wiped out? 👇\n\n#WaterHyacinth #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261208-1300-594/slide1.jpg"
+   ],
+   "paths": [
+    "media/20261208-1300-594/slide1.jpg"
+   ],
+   "status": "pending",
+   "title": "Pontederia crassipes",
+   "db": 594,
+   "fb_post_id": "1410429232164439_122098125363577392",
+   "publish_at": "2026-12-08T13:00:00+00:00",
+   "uk_time": "Tue 08 Dec 13:00"
+  },
+  {
+   "id": "20261208-1700-603",
+   "caption": "This hypercar can launch without using its engine.\n\nThe Aston Martin Valkyrie AMR-LMH was planned to race without a hybrid system, unlike the road car. A 'starternator' does the launching instead.\n\nDoes the Valkyrie race car need a hybrid? 👇\n\n#MartinValkyrieAMRLMH #Engineering #Cars #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261208-1700-603/slide1.jpg"
+   ],
+   "paths": [
+    "media/20261208-1700-603/slide1.jpg"
+   ],
+   "status": "pending",
+   "title": "Aston Martin Valkyrie AMR-LMH",
+   "db": 603,
+   "fb_post_id": "1410429232164439_122098125489577392",
+   "publish_at": "2026-12-08T17:00:00+00:00",
+   "uk_time": "Tue 08 Dec 17:00"
+  },
+  {
+   "id": "20261208-2100-595",
+   "caption": "This Turkish bridge ranks fifth tallest in the world.\n\nThe 1915 Çanakkale Bridge opened on 18 March 2022, earlier than the September 2023 completion first planned.\n\nWould you drive across this bridge? 👇\n\n#Facts #MindBlown #DidYouKnow #FunFacts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261208-2100-595/slide1.jpg"
+   ],
+   "paths": [
+    "media/20261208-2100-595/slide1.jpg"
+   ],
+   "status": "pending",
+   "title": "1915 Çanakkale Bridge",
+   "db": 595,
+   "fb_post_id": "1410429232164439_122098125627577392",
+   "publish_at": "2026-12-08T21:00:00+00:00",
+   "uk_time": "Tue 08 Dec 21:00"
   }
  ],
- "bank": [],
+ "bank": [
+  {
+   "id": "bank-598",
+   "caption": "They had to cover the whole mine every night.\n\nThe climate was so harsh that machinery would freeze otherwise. Mir was the Soviet Union's first developed diamond mine.\n\nCould you work in that cold? 👇\n\n#DiamondMine #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-598/slide1.jpg"
+   ],
+   "paths": [
+    "media/bank-598/slide1.jpg"
+   ],
+   "status": "bank",
+   "title": "Mir mine",
+   "db": 598
+  }
+ ],
  "times": [
   "09:00",
   "13:00",
