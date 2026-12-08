@@ -235,23 +235,41 @@
    "fb_post_id": "1410429232164439_122098125627577392",
    "publish_at": "2026-12-08T21:00:00+00:00",
    "uk_time": "Tue 08 Dec 21:00"
-  }
- ],
- "bank": [
+  },
   {
-   "id": "bank-598",
-   "caption": "They had to cover the whole mine every night.\n\nThe climate was so harsh that machinery would freeze otherwise. Mir was the Soviet Union's first developed diamond mine.\n\nCould you work in that cold? 👇\n\n#DiamondMine #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "id": "20261209-0900-649",
+   "caption": "Your new job is saving an agency about to shut down.\n\nIn Ananta you arrive in Nova City as a newly appointed Captain, and the game shows off martial arts and multi-character missions.\n\nWould you pre-order Ananta? 👇\n\n#AnantaLaunchesOnPS5 #Gaming #VideoGames #DidYouKnow #Facts",
    "images": [
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-598/slide1.jpg"
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261209-0900-649/slide1.jpg"
    ],
    "paths": [
-    "media/bank-598/slide1.jpg"
+    "media/20261209-0900-649/slide1.jpg"
    ],
-   "status": "bank",
-   "title": "Mir mine",
-   "db": 598
+   "status": "pending",
+   "title": "Ananta launches on PS5 January 15, 2027, new gameplay revealed",
+   "db": 649,
+   "fb_post_id": "1410429232164439_122098762875577392",
+   "publish_at": "2026-12-09T09:00:00+00:00",
+   "uk_time": "Wed 09 Dec 09:00"
+  },
+  {
+   "id": "20261209-1300-646",
+   "caption": "Your TV can now be your whole console.\n\nGrand Theft Auto VI, the highest-selling game at launch in Xbox history, streams on select Samsung Smart TVs. Already own it on Xbox? You don't need to buy it again.\n\nWould you stream Grand Theft Auto VI? 👇\n\n#GrandTheftAutoVI #Gaming #VideoGames #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261209-1300-646/slide1.jpg"
+   ],
+   "paths": [
+    "media/20261209-1300-646/slide1.jpg"
+   ],
+   "status": "pending",
+   "title": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
+   "db": 646,
+   "fb_post_id": "1410429232164439_122098763019577392",
+   "publish_at": "2026-12-09T13:00:00+00:00",
+   "uk_time": "Wed 09 Dec 13:00"
   }
  ],
+ "bank": [],
  "times": [
   "09:00",
   "13:00",
