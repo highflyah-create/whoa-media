@@ -271,12 +271,16 @@
    "paths": [
     "media/20261209-1300-646/slide1.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
    "db": 646,
    "fb_post_id": "1410429232164439_122098763019577392",
    "publish_at": "2026-12-09T13:00:00+00:00",
-   "uk_time": "Wed 09 Dec 13:00"
+   "uk_time": "Wed 09 Dec 13:00",
+   "container": "17907642318395208",
+   "media_id": "18137669695747834",
+   "published_at": "2026-12-09T13:00:11.835978+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261209-1700-598",
