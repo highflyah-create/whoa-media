@@ -140,7 +140,8 @@
    "container": "17907112137395208",
    "media_id": "18662134582043773",
    "published_at": "2026-12-07T13:00:15.937463+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-09T17:00:12.507061+00:00"
   },
   {
    "id": "20261207-1700-543",
@@ -291,12 +292,16 @@
    "paths": [
     "media/20261209-1700-598/slide1.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Mir mine",
    "db": 598,
    "fb_post_id": "1410429232164439_122098762947577392",
    "publish_at": "2026-12-09T17:00:00+00:00",
-   "uk_time": "Wed 09 Dec 17:00"
+   "uk_time": "Wed 09 Dec 17:00",
+   "container": "17907696690395208",
+   "media_id": "18120829912826928",
+   "published_at": "2026-12-09T17:00:12.507061+00:00",
+   "published_by": "github"
   }
  ],
  "bank": [],
