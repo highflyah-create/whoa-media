@@ -182,7 +182,8 @@
    "container": "17907346476395208",
    "media_id": "17956818504342021",
    "published_at": "2026-12-08T09:00:12.227808+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-10T09:00:13.012987+00:00"
   },
   {
    "id": "20261208-1300-594",
@@ -317,12 +318,20 @@
     "media/20261210-0900-724/slide2.jpg",
     "media/20261210-0900-724/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Fortingall Yew",
    "db": 724,
    "fb_post_id": "1410429232164439_122099896455577392",
    "publish_at": "2026-12-10T09:00:00+00:00",
-   "uk_time": "Thu 10 Dec 09:00"
+   "uk_time": "Thu 10 Dec 09:00",
+   "container": "17907861624395208",
+   "readback": {
+    "images": 3,
+    "want": 3
+   },
+   "media_id": "17917796526283739",
+   "published_at": "2026-12-10T09:00:13.012987+00:00",
+   "published_by": "github"
   }
  ],
  "bank": [],
