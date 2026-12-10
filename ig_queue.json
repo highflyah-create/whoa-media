@@ -203,7 +203,8 @@
    "container": "17907388992395208",
    "media_id": "18152083675586090",
    "published_at": "2026-12-08T13:00:12.155208+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-10T13:00:14.197029+00:00"
   },
   {
    "id": "20261208-1700-603",
@@ -346,12 +347,20 @@
     "media/20261210-1300-716/slide2.jpg",
     "media/20261210-1300-716/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Danaus (butterfly)",
    "db": 716,
    "fb_post_id": "1410429232164439_122100168951577392",
    "publish_at": "2026-12-10T13:00:00+00:00",
-   "uk_time": "Thu 10 Dec 13:00"
+   "uk_time": "Thu 10 Dec 13:00",
+   "container": "17907911145395208",
+   "readback": {
+    "images": 3,
+    "want": 3
+   },
+   "media_id": "17878547493629979",
+   "published_at": "2026-12-10T13:00:14.197029+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261210-1700-741",
