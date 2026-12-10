@@ -224,7 +224,8 @@
    "container": "17907451227395208",
    "media_id": "18153103894577468",
    "published_at": "2026-12-08T17:00:13.018339+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-10T17:00:18.902260+00:00"
   },
   {
    "id": "20261208-2100-595",
@@ -375,12 +376,20 @@
     "media/20261210-1700-741/slide2.jpg",
     "media/20261210-1700-741/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Bovidae",
    "db": 741,
    "fb_post_id": "1410429232164439_122100169239577392",
    "publish_at": "2026-12-10T17:00:00+00:00",
-   "uk_time": "Thu 10 Dec 17:00"
+   "uk_time": "Thu 10 Dec 17:00",
+   "container": "17907973335395208",
+   "readback": {
+    "images": 3,
+    "want": 3
+   },
+   "media_id": "18022348799949722",
+   "published_at": "2026-12-10T17:00:18.902260+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261210-2100-728",
