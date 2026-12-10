@@ -414,6 +414,23 @@
  ],
  "bank": [
   {
+   "id": "bank-806",
+   "caption": "A butterfly with a crown for a nickname.\n\nThese tropical beauties are called eggflies or diadems, and there is a blue-banded one too.\n\nEggfly or diadem: which name wins? 👇\n\n#WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-806/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-806/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-806/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-806/slide1.jpg",
+    "media/bank-806/slide2.jpg",
+    "media/bank-806/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Hypolimnas",
+   "db": 806
+  },
+  {
    "id": "bank-814",
    "caption": "Very distant galaxies can recede faster than light.\n\nThe speed limit only applies locally, and the expanding universe doesn't need any space outside it.\n\nDoes this make your head hurt too? 👇\n\n#WeirdFacts #MindBlown #DidYouKnow #Facts",
    "images": [
