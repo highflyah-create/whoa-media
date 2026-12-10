@@ -245,7 +245,8 @@
    "container": "17907486708395208",
    "media_id": "17916845010489747",
    "published_at": "2026-12-08T21:00:11.313990+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-10T21:00:13.340784+00:00"
   },
   {
    "id": "20261209-0900-649",
@@ -404,12 +405,20 @@
     "media/20261210-2100-805/slide2.jpg",
     "media/20261210-2100-805/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Trachemys",
    "db": 805,
    "fb_post_id": "1410429232164439_122100494253577392",
    "publish_at": "2026-12-10T21:00:00+00:00",
-   "uk_time": "Thu 10 Dec 21:00"
+   "uk_time": "Thu 10 Dec 21:00",
+   "container": "17908018887395208",
+   "readback": {
+    "images": 3,
+    "want": 3
+   },
+   "media_id": "18392029873228644",
+   "published_at": "2026-12-10T21:00:13.340784+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261211-0900-806",
