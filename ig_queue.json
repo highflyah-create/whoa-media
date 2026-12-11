@@ -266,7 +266,8 @@
    "container": "17907602349395208",
    "media_id": "18115123943184504",
    "published_at": "2026-12-09T09:42:46.086099+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-11T13:00:11.258684+00:00"
   },
   {
    "id": "20261209-1300-646",
@@ -461,12 +462,20 @@
     "media/20261211-1300-851/slide2.jpg",
     "media/20261211-1300-851/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Battle Net has collected the last 30 years of your stats, which is how I found out I've pushed the payload in Overwatch 181,923 meters, the equivalent of 20.6 Mount Everests",
    "db": 851,
    "fb_post_id": "1410429232164439_122100560601577392",
    "publish_at": "2026-12-11T13:00:00+00:00",
-   "uk_time": "Fri 11 Dec 13:00"
+   "uk_time": "Fri 11 Dec 13:00",
+   "container": "17908189665395208",
+   "readback": {
+    "images": 3,
+    "want": 3
+   },
+   "media_id": "18174723610463394",
+   "published_at": "2026-12-11T13:00:11.258684+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261211-1700-814",
