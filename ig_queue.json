@@ -287,7 +287,8 @@
    "container": "17907642318395208",
    "media_id": "18137669695747834",
    "published_at": "2026-12-09T13:00:11.835978+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-11T17:00:13.084834+00:00"
   },
   {
    "id": "20261209-1700-598",
@@ -307,7 +308,8 @@
    "container": "17907696690395208",
    "media_id": "18120829912826928",
    "published_at": "2026-12-09T17:00:12.507061+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-11T17:00:13.084834+00:00"
   },
   {
    "id": "20261210-0900-724",
@@ -490,12 +492,20 @@
     "media/20261211-1700-814/slide2.jpg",
     "media/20261211-1700-814/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Expansion of the universe",
    "db": 814,
    "fb_post_id": "1410429232164439_122100560901577392",
    "publish_at": "2026-12-11T17:00:00+00:00",
-   "uk_time": "Fri 11 Dec 17:00"
+   "uk_time": "Fri 11 Dec 17:00",
+   "container": "17908248528395208",
+   "readback": {
+    "images": 3,
+    "want": 3
+   },
+   "media_id": "18038561951914748",
+   "published_at": "2026-12-11T17:00:13.084834+00:00",
+   "published_by": "github"
   }
  ],
  "bank": [],
