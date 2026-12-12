@@ -557,61 +557,89 @@
    "fb_post_id": "1410429232164439_122102339211577392",
    "publish_at": "2026-12-12T21:00:00+00:00",
    "uk_time": "Sat 12 Dec 21:00"
-  }
- ],
- "bank": [
-  {
-   "id": "bank-895",
-   "caption": "One duck can breed with 63 other species.\n\nThat is a severe threat to native waterfowl. And the ducklings can swim the moment they hatch.\n\nDid you know mallards mix with 63 species? 👇\n\n#Mallard #WeirdFacts #MindBlown #DidYouKnow #Facts",
-   "images": [
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-895/slide1.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-895/slide2.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-895/slide3.jpg"
-   ],
-   "paths": [
-    "media/bank-895/slide1.jpg",
-    "media/bank-895/slide2.jpg",
-    "media/bank-895/slide3.jpg"
-   ],
-   "status": "bank",
-   "title": "Mallard",
-   "db": 895
   },
   {
-   "id": "bank-901",
+   "id": "20261213-0900-888",
+   "caption": "This songbird started life under a different name.\n\nIt was originally described in the genus Turdus, and it lives across parts of Angola, Namibia, Botswana and South Africa.\n\nHave you ever spotted a bulbul? 👇\n\n#AfricanRedEyedBulbul #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261213-0900-888/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261213-0900-888/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261213-0900-888/slide3.jpg"
+   ],
+   "paths": [
+    "media/20261213-0900-888/slide1.jpg",
+    "media/20261213-0900-888/slide2.jpg",
+    "media/20261213-0900-888/slide3.jpg"
+   ],
+   "status": "pending",
+   "title": "African red-eyed bulbul",
+   "db": 888,
+   "fb_post_id": "1410429232164439_122102280981577392",
+   "publish_at": "2026-12-13T09:00:00+00:00",
+   "uk_time": "Sun 13 Dec 09:00"
+  },
+  {
+   "id": "20261213-1300-901",
    "caption": "A vaccine against West Nile virus has worked on robins.\n\nIt was given to six American robins aged three to five weeks old.\n\nShould wild birds be vaccinated? 👇\n\n#AmericanRobin #GoodNews #Wholesome #DidYouKnow #Facts",
    "images": [
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-901/slide1.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-901/slide2.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-901/slide3.jpg"
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261213-1300-901/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261213-1300-901/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261213-1300-901/slide3.jpg"
    ],
    "paths": [
-    "media/bank-901/slide1.jpg",
-    "media/bank-901/slide2.jpg",
-    "media/bank-901/slide3.jpg"
+    "media/20261213-1300-901/slide1.jpg",
+    "media/20261213-1300-901/slide2.jpg",
+    "media/20261213-1300-901/slide3.jpg"
    ],
-   "status": "bank",
+   "status": "pending",
    "title": "American robin",
-   "db": 901
+   "db": 901,
+   "fb_post_id": "1410429232164439_122102339571577392",
+   "publish_at": "2026-12-13T13:00:00+00:00",
+   "uk_time": "Sun 13 Dec 13:00"
   },
   {
-   "id": "bank-906",
+   "id": "20261213-1700-906",
    "caption": "The highest mountain on Earth is still getting higher.\n\nIt is rising by about 2 mm per year. In 1953, George Lowe said he saw bar-headed geese flying over the summit.\n\nWould you climb Mount Everest if you could? 👇\n\n#MountEverest #Facts #MindBlown #DidYouKnow #FunFacts",
    "images": [
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-906/slide1.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-906/slide2.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-906/slide3.jpg"
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261213-1700-906/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261213-1700-906/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261213-1700-906/slide3.jpg"
    ],
    "paths": [
-    "media/bank-906/slide1.jpg",
-    "media/bank-906/slide2.jpg",
-    "media/bank-906/slide3.jpg"
+    "media/20261213-1700-906/slide1.jpg",
+    "media/20261213-1700-906/slide2.jpg",
+    "media/20261213-1700-906/slide3.jpg"
    ],
-   "status": "bank",
+   "status": "pending",
    "title": "Mount Everest",
-   "db": 906
+   "db": 906,
+   "fb_post_id": "1410429232164439_122102339859577392",
+   "publish_at": "2026-12-13T17:00:00+00:00",
+   "uk_time": "Sun 13 Dec 17:00"
+  },
+  {
+   "id": "20261213-2100-895",
+   "caption": "One duck can breed with 63 other species.\n\nThat is a severe threat to native waterfowl. And the ducklings can swim the moment they hatch.\n\nDid you know mallards mix with 63 species? 👇\n\n#Mallard #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261213-2100-895/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261213-2100-895/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261213-2100-895/slide3.jpg"
+   ],
+   "paths": [
+    "media/20261213-2100-895/slide1.jpg",
+    "media/20261213-2100-895/slide2.jpg",
+    "media/20261213-2100-895/slide3.jpg"
+   ],
+   "status": "pending",
+   "title": "Mallard",
+   "db": 895,
+   "fb_post_id": "1410429232164439_122102340105577392",
+   "publish_at": "2026-12-13T21:00:00+00:00",
+   "uk_time": "Sun 13 Dec 21:00"
   }
  ],
+ "bank": [],
  "times": [
   "09:00",
   "13:00",
