@@ -528,25 +528,7 @@
    "uk_time": "Sat 12 Dec 17:00"
   }
  ],
- "bank": [
-  {
-   "id": "bank-888",
-   "caption": "This songbird started life under a different name.\n\nIt was originally described in the genus Turdus, and it lives across parts of Angola, Namibia, Botswana and South Africa.\n\nHave you ever spotted a bulbul? 👇\n\n#AfricanRedEyedBulbul #WeirdFacts #MindBlown #DidYouKnow #Facts",
-   "images": [
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-888/slide1.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-888/slide2.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-888/slide3.jpg"
-   ],
-   "paths": [
-    "media/bank-888/slide1.jpg",
-    "media/bank-888/slide2.jpg",
-    "media/bank-888/slide3.jpg"
-   ],
-   "status": "bank",
-   "title": "African red-eyed bulbul",
-   "db": 888
-  }
- ],
+ "bank": [],
  "times": [
   "09:00",
   "13:00",
