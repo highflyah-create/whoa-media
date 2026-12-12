@@ -337,7 +337,8 @@
    },
    "media_id": "17917796526283739",
    "published_at": "2026-12-10T09:00:13.012987+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-12T17:00:20.273681+00:00"
   },
   {
    "id": "20261210-1300-716",
@@ -365,7 +366,8 @@
    },
    "media_id": "17878547493629979",
    "published_at": "2026-12-10T13:00:14.197029+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-12T17:00:20.273681+00:00"
   },
   {
    "id": "20261210-1700-741",
@@ -393,7 +395,8 @@
    },
    "media_id": "18022348799949722",
    "published_at": "2026-12-10T17:00:18.902260+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-12T17:00:20.273681+00:00"
   },
   {
    "id": "20261210-2100-805",
@@ -520,12 +523,20 @@
     "media/20261212-1700-883/slide2.jpg",
     "media/20261212-1700-883/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Marine iguana",
    "db": 883,
    "fb_post_id": "1410429232164439_122102280663577392",
    "publish_at": "2026-12-12T17:00:00+00:00",
-   "uk_time": "Sat 12 Dec 17:00"
+   "uk_time": "Sat 12 Dec 17:00",
+   "container": "17908523865395208",
+   "readback": {
+    "images": 3,
+    "want": 3
+   },
+   "media_id": "18138729353502312",
+   "published_at": "2026-12-12T17:00:20.273681+00:00",
+   "published_by": "github"
   }
  ],
  "bank": [],
