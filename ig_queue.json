@@ -639,7 +639,76 @@
    "uk_time": "Sun 13 Dec 21:00"
   }
  ],
- "bank": [],
+ "bank": [
+  {
+   "id": "bank-909",
+   "caption": "One magpie even hitched a ride to Egypt.\n\nIt was probably carried on a ship from Türkiye or Cyprus, and it was the first ever record there.\n\nDo you believe the old magpie proverb? 👇\n\n#EurasianMagpie #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-909/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-909/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-909/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-909/slide1.jpg",
+    "media/bank-909/slide2.jpg",
+    "media/bank-909/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Eurasian magpie",
+   "db": 909
+  },
+  {
+   "id": "bank-912",
+   "caption": "The ruins still point at the sun.\n\nThe monument faces the summer solstice sunrise and the winter solstice sunset, and it may have been a burial ground from the start.\n\nWas Stonehenge built to track the sun? 👇\n\n#Stonehenge #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-912/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-912/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-912/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-912/slide1.jpg",
+    "media/bank-912/slide2.jpg",
+    "media/bank-912/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Stonehenge",
+   "db": 912
+  },
+  {
+   "id": "bank-914",
+   "caption": "Some sunflowers tower over a grown adult.\n\nTheir seeds are arranged in a pattern that follows the Fibonacci sequence.\n\nHave you ever grown a sunflower? 👇\n\n#CommonSunflower #Facts #MindBlown #DidYouKnow #FunFacts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-914/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-914/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-914/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-914/slide1.jpg",
+    "media/bank-914/slide2.jpg",
+    "media/bank-914/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Common sunflower",
+   "db": 914
+  },
+  {
+   "id": "bank-920",
+   "caption": "Rich families once competed over who could grow the best one.\n\nIn Hawaii, importing hummingbirds was even prohibited where pineapples were canned.\n\nWould you grow a pineapple to show off? 👇\n\n#Pineapple #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-920/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-920/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-920/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-920/slide1.jpg",
+    "media/bank-920/slide2.jpg",
+    "media/bank-920/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Pineapple",
+   "db": 920
+  }
+ ],
  "times": [
   "09:00",
   "13:00",
