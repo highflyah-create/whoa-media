@@ -511,7 +511,8 @@
    },
    "media_id": "18038561951914748",
    "published_at": "2026-12-11T17:00:13.084834+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-13T17:00:13.107086+00:00"
   },
   {
    "id": "20261212-1700-883",
@@ -638,12 +639,20 @@
     "media/20261213-1700-906-c18/slide2.jpg",
     "media/20261213-1700-906-c18/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Mount Everest",
    "db": 906,
    "fb_post_id": "1410429232164439_122102981841577392",
    "publish_at": "2026-12-13T17:00:00+00:00",
-   "uk_time": "Sun 13 Dec 17:00"
+   "uk_time": "Sun 13 Dec 17:00",
+   "container": "17908802865395208",
+   "readback": {
+    "images": 3,
+    "want": 3
+   },
+   "media_id": "18123174476608239",
+   "published_at": "2026-12-13T17:00:13.107086+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261213-2100-895-c18",
