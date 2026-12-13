@@ -482,7 +482,8 @@
    },
    "media_id": "18174723610463394",
    "published_at": "2026-12-11T13:00:11.258684+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-13T13:00:13.345291+00:00"
   },
   {
    "id": "20261211-1700-814",
@@ -609,12 +610,20 @@
     "media/20261213-1300-935-c18/slide2.jpg",
     "media/20261213-1300-935-c18/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "North American T-6 Texan",
    "db": 935,
    "fb_post_id": "1410429232164439_122102980725577392",
    "publish_at": "2026-12-13T13:00:00+00:00",
-   "uk_time": "Sun 13 Dec 13:00"
+   "uk_time": "Sun 13 Dec 13:00",
+   "container": "17908744623395208",
+   "readback": {
+    "images": 3,
+    "want": 3
+   },
+   "media_id": "18032561021927957",
+   "published_at": "2026-12-13T13:00:13.345291+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261213-1700-906-c18",
