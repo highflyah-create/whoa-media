@@ -697,12 +697,20 @@
     "media/20261214-0900-1055/slide3.jpg",
     "media/20261214-0900-1055/slide4.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Anthony Joshua beats Tyson Fury by majority decision to win vacant WBA heavyweight title",
    "db": 1055,
    "fb_post_id": "1410429232164439_122103491805577392",
    "publish_at": "2026-12-14T09:00:00+00:00",
-   "uk_time": "Mon 14 Dec 09:00"
+   "uk_time": "Mon 14 Dec 09:00",
+   "container": "17909001633395208",
+   "readback": {
+    "images": 4,
+    "want": 4
+   },
+   "media_id": "17972429085197494",
+   "published_at": "2026-12-14T09:00:14.266501+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261214-1300-914",
