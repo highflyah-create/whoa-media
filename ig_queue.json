@@ -867,12 +867,14 @@
     "media/20261215-1700-1104/slide3.jpg",
     "media/20261215-1700-1104/slide4.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
    "db": 1104,
    "fb_post_id": "1410429232164439_122104387395577392",
    "publish_at": "2026-12-15T17:00:00+00:00",
-   "uk_time": "Tue 15 Dec 17:00"
+   "uk_time": "Tue 15 Dec 17:00",
+   "claimed_by": "pc",
+   "claimed_at": "2026-12-15T17:10:27.073440+00:00"
   },
   {
    "id": "20261215-2100-1047-f19",
