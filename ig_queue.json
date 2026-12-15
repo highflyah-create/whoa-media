@@ -627,7 +627,8 @@
    },
    "media_id": "18032561021927957",
    "published_at": "2026-12-13T13:00:13.345291+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-15T13:15:39.419813+00:00"
   },
   {
    "id": "20261213-1700-906-c18",
@@ -840,14 +841,17 @@
     "media/20261215-1300-1004-f20/slide2.jpg",
     "media/20261215-1300-1004-f20/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Sweet chestnut",
    "db": 1004,
    "fb_post_id": "1410429232164439_122104964811577392",
    "publish_at": "2026-12-15T13:00:00+00:00",
    "uk_time": "Tue 15 Dec 13:00",
    "claimed_by": "pc",
-   "claimed_at": "2026-12-15T13:10:28.059385+00:00"
+   "claimed_at": "2026-12-15T13:10:28.059385+00:00",
+   "media_id": "18354656938251572",
+   "published_at": "2026-12-15T13:15:39.419813+00:00",
+   "note": "found already on Instagram; not posted again"
   },
   {
    "id": "20261215-1700-1104",
