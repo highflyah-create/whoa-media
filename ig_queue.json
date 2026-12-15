@@ -685,7 +685,8 @@
    },
    "media_id": "18148432642617702",
    "published_at": "2026-12-13T21:00:11.729792+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-15T21:15:37.839810+00:00"
   },
   {
    "id": "20261214-0900-1055",
@@ -894,14 +895,17 @@
     "media/20261215-2100-1047-f19/slide3.jpg",
     "media/20261215-2100-1047-f19/slide4.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Tesla's driverless Cybercab hits Miami streets",
    "db": 1047,
    "fb_post_id": "1410429232164439_122104499667577392",
    "publish_at": "2026-12-15T21:00:00+00:00",
    "uk_time": "Tue 15 Dec 21:00",
    "claimed_by": "pc",
-   "claimed_at": "2026-12-15T21:10:27.598983+00:00"
+   "claimed_at": "2026-12-15T21:10:27.598983+00:00",
+   "media_id": "18005383275044662",
+   "published_at": "2026-12-15T21:15:37.839810+00:00",
+   "note": "found already on Instagram; not posted again"
   },
   {
    "id": "20261216-0900-1070",
