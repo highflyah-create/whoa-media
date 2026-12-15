@@ -598,7 +598,8 @@
    },
    "media_id": "18507770431108483",
    "published_at": "2026-12-13T09:00:15.104018+00:00",
-   "published_by": "github"
+   "published_by": "github",
+   "cleaned": "2026-12-15T09:00:16.423969+00:00"
   },
   {
    "id": "20261213-1300-935-c18",
@@ -811,12 +812,20 @@
     "media/20261215-0900-909/slide2.jpg",
     "media/20261215-0900-909/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "Eurasian magpie",
    "db": 909,
    "fb_post_id": "1410429232164439_122104375419577392",
    "publish_at": "2026-12-15T09:00:00+00:00",
-   "uk_time": "Tue 15 Dec 09:00"
+   "uk_time": "Tue 15 Dec 09:00",
+   "container": "17909297397395208",
+   "readback": {
+    "images": 3,
+    "want": 3
+   },
+   "media_id": "18123091283106620",
+   "published_at": "2026-12-15T09:00:16.423969+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261215-1300-1004",
