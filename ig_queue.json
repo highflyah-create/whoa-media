@@ -894,12 +894,14 @@
     "media/20261215-2100-1047-f19/slide3.jpg",
     "media/20261215-2100-1047-f19/slide4.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Tesla's driverless Cybercab hits Miami streets",
    "db": 1047,
    "fb_post_id": "1410429232164439_122104499667577392",
    "publish_at": "2026-12-15T21:00:00+00:00",
-   "uk_time": "Tue 15 Dec 21:00"
+   "uk_time": "Tue 15 Dec 21:00",
+   "claimed_by": "pc",
+   "claimed_at": "2026-12-15T21:10:27.598983+00:00"
   },
   {
    "id": "20261216-0900-1070",
