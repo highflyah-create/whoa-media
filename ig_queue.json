@@ -840,12 +840,14 @@
     "media/20261215-1300-1004-f20/slide2.jpg",
     "media/20261215-1300-1004-f20/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Sweet chestnut",
    "db": 1004,
    "fb_post_id": "1410429232164439_122104964811577392",
    "publish_at": "2026-12-15T13:00:00+00:00",
-   "uk_time": "Tue 15 Dec 13:00"
+   "uk_time": "Tue 15 Dec 13:00",
+   "claimed_by": "pc",
+   "claimed_at": "2026-12-15T13:10:28.059385+00:00"
   },
   {
    "id": "20261215-1700-1104",
