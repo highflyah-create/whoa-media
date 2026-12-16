@@ -1,0 +1,1 @@
+Fix 22: Instagram publishing paused (duplicates on 15 Dec). ig_publish.py publishes nothing while this file exists.

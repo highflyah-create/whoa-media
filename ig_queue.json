@@ -919,12 +919,13 @@
     "media/20261216-0900-1070/slide2.jpg",
     "media/20261216-0900-1070/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "paused",
    "title": "Takahē",
    "db": 1070,
    "fb_post_id": "1410429232164439_122105396979577392",
    "publish_at": "2026-12-16T09:00:00+00:00",
-   "uk_time": "Wed 16 Dec 09:00"
+   "uk_time": "Wed 16 Dec 09:00",
+   "paused_from": "pending"
   },
   {
    "id": "20261216-1300-1272",
@@ -939,12 +940,13 @@
     "media/20261216-1300-1272/slide2.jpg",
     "media/20261216-1300-1272/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "paused",
    "title": "Black-tailed prairie dog",
    "db": 1272,
    "fb_post_id": "1410429232164439_122105447007577392",
    "publish_at": "2026-12-16T13:00:00+00:00",
-   "uk_time": "Wed 16 Dec 13:00"
+   "uk_time": "Wed 16 Dec 13:00",
+   "paused_from": "pending"
   },
   {
    "id": "20261216-1700-1097-f21",
@@ -959,12 +961,13 @@
     "media/20261216-1700-1097-f21/slide2.jpg",
     "media/20261216-1700-1097-f21/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "paused",
    "title": "Tesla Cybertruck",
    "db": 1097,
    "fb_post_id": "1410429232164439_122105441571577392",
    "publish_at": "2026-12-16T17:00:00+00:00",
-   "uk_time": "Wed 16 Dec 17:00"
+   "uk_time": "Wed 16 Dec 17:00",
+   "paused_from": "pending"
   },
   {
    "id": "20261216-2100-987",
@@ -979,12 +982,13 @@
     "media/20261216-2100-987/slide2.jpg",
     "media/20261216-2100-987/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "paused",
    "title": "Hydrangea macrophylla",
    "db": 987,
    "fb_post_id": "1410429232164439_122105442561577392",
    "publish_at": "2026-12-16T21:00:00+00:00",
-   "uk_time": "Wed 16 Dec 21:00"
+   "uk_time": "Wed 16 Dec 21:00",
+   "paused_from": "pending"
   }
  ],
  "bank": [
