@@ -978,7 +978,7 @@
     "media/20261216-1700-1097-f21/slide2.jpg",
     "media/20261216-1700-1097-f21/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Tesla Cybertruck",
    "db": 1097,
    "fb_post_id": "1410429232164439_122105441571577392",
@@ -989,7 +989,10 @@
    "claim_id": "6b5e73a47646",
    "run": "49853283498",
    "container": "17909729628395208",
-   "publish_called_at": "2026-12-16T17:00:41.931380+00:00"
+   "publish_called_at": "2026-12-16T17:00:41.931380+00:00",
+   "media_id": "17959173579094100",
+   "published_at": "2026-12-16T17:00:19.690311+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261216-2100-1190-f22",
