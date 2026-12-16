@@ -919,14 +919,12 @@
     "media/20261216-0900-1070/slide2.jpg",
     "media/20261216-0900-1070/slide3.jpg"
    ],
-   "status": "paused",
+   "status": "pending",
    "title": "Takahē",
    "db": 1070,
    "fb_post_id": "1410429232164439_122105396979577392",
    "publish_at": "2026-12-16T09:00:00+00:00",
-   "uk_time": "Wed 16 Dec 09:00",
-   "paused_from": "pending",
-   "dry_run_claim_test": "2026-12-16T00:44:30.255151+00:00"
+   "uk_time": "Wed 16 Dec 09:00"
   },
   {
    "id": "20261216-1300-1272",
