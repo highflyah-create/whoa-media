@@ -959,13 +959,12 @@
     "media/20261216-1700-1097-f21/slide2.jpg",
     "media/20261216-1700-1097-f21/slide3.jpg"
    ],
-   "status": "paused",
+   "status": "pending",
    "title": "Tesla Cybertruck",
    "db": 1097,
    "fb_post_id": "1410429232164439_122105441571577392",
    "publish_at": "2026-12-16T17:00:00+00:00",
-   "uk_time": "Wed 16 Dec 17:00",
-   "paused_from": "pending"
+   "uk_time": "Wed 16 Dec 17:00"
   },
   {
    "id": "20261216-2100-1190-f22",
