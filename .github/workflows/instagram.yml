@@ -1,6 +1,8 @@
 # Publishes Whoa HQ's queued Instagram carousels at 09:00, 13:00, 17:00 and 21:00 UK time.
 # GitHub's clock is UTC and the UK moves its clocks, so it wakes at both possible UTC hours.
 # The script only publishes posts whose time has come, so the extra wake-ups do nothing.
+# Fix 22: ig_publish.py claims each post with its own commit on main before publishing (IG_QUEUE_PUSH=git) and prints
+# unbuffered (-u), so a run that is stopped still shows what it did.
 name: Instagram
 
 on:
@@ -35,7 +37,9 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           PAGE_ID: ${{ secrets.PAGE_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python ig_publish.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
+          IG_QUEUE_PUSH: git
+          PYTHONUNBUFFERED: "1"
+        run: python -u ig_publish.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
       - name: Save the queue and remove old images
         if: always() && !(github.event_name == 'workflow_dispatch' && inputs.dry_run)
         run: |
