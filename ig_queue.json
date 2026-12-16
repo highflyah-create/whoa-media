@@ -949,7 +949,7 @@
     "media/20261216-1300-1272/slide2.jpg",
     "media/20261216-1300-1272/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Black-tailed prairie dog",
    "db": 1272,
    "fb_post_id": "1410429232164439_122105447007577392",
@@ -960,7 +960,10 @@
    "claim_id": "d6fd8a5f489e",
    "run": "49802405880",
    "container": "17909667138395208",
-   "publish_called_at": "2026-12-16T13:00:43.734555+00:00"
+   "publish_called_at": "2026-12-16T13:00:43.734555+00:00",
+   "media_id": "18148375036719403",
+   "published_at": "2026-12-16T13:00:15.241640+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261216-1700-1097-f21",
