@@ -1009,12 +1009,16 @@
     "media/20261216-2100-1190-f22/slide2.jpg",
     "media/20261216-2100-1190-f22/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "C/2022 E3 (ZTF)",
    "db": 1190,
    "fb_post_id": "1410429232164439_122105443185577392",
    "publish_at": "2026-12-16T21:00:00+00:00",
-   "uk_time": "Wed 16 Dec 21:00"
+   "uk_time": "Wed 16 Dec 21:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-16T21:00:17.391316+00:00",
+   "claim_id": "3e925169d819",
+   "run": "49903567189"
   },
   {
    "id": "20261217-0900-978",
