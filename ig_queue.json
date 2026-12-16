@@ -919,12 +919,16 @@
     "media/20261216-0900-1070/slide2.jpg",
     "media/20261216-0900-1070/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Takahē",
    "db": 1070,
    "fb_post_id": "1410429232164439_122105396979577392",
    "publish_at": "2026-12-16T09:00:00+00:00",
-   "uk_time": "Wed 16 Dec 09:00"
+   "uk_time": "Wed 16 Dec 09:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-16T09:00:19.421268+00:00",
+   "claim_id": "78867534e4d1",
+   "run": "49758989822"
   },
   {
    "id": "20261216-1300-1272",
