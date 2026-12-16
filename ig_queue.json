@@ -919,7 +919,7 @@
     "media/20261216-0900-1070/slide2.jpg",
     "media/20261216-0900-1070/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Takahē",
    "db": 1070,
    "fb_post_id": "1410429232164439_122105396979577392",
@@ -930,7 +930,10 @@
    "claim_id": "78867534e4d1",
    "run": "49758989822",
    "container": "17909604474395208",
-   "publish_called_at": "2026-12-16T09:00:41.262375+00:00"
+   "publish_called_at": "2026-12-16T09:00:41.262375+00:00",
+   "media_id": "18106365662533831",
+   "published_at": "2026-12-16T09:00:17.792304+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261216-1300-1272",
