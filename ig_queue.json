@@ -978,12 +978,16 @@
     "media/20261216-1700-1097-f21/slide2.jpg",
     "media/20261216-1700-1097-f21/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Tesla Cybertruck",
    "db": 1097,
    "fb_post_id": "1410429232164439_122105441571577392",
    "publish_at": "2026-12-16T17:00:00+00:00",
-   "uk_time": "Wed 16 Dec 17:00"
+   "uk_time": "Wed 16 Dec 17:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-16T17:00:21.025869+00:00",
+   "claim_id": "6b5e73a47646",
+   "run": "49853283498"
   },
   {
    "id": "20261216-2100-1190-f22",
