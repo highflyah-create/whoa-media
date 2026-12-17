@@ -1125,12 +1125,16 @@
     "media/20261217-2100-1423/slide3.jpg",
     "media/20261217-2100-1423/slide4.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Spyro: A Realm Beyond devs didn't use AI, but still got the game ready in two years because they've \"worked together for many, many years\"",
    "db": 1423,
    "fb_post_id": "1410429232164439_122106521073577392",
    "publish_at": "2026-12-17T21:00:00+00:00",
-   "uk_time": "Thu 17 Dec 21:00"
+   "uk_time": "Thu 17 Dec 21:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-17T21:00:22.296524+00:00",
+   "claim_id": "765696bde79d",
+   "run": "50156402680"
   },
   {
    "id": "20261218-0900-1181",
