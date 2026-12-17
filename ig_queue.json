@@ -1069,12 +1069,15 @@
     "media/20261217-1300-1094/slide2.jpg",
     "media/20261217-1300-1094/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "McDonnell Douglas F-15 Eagle",
    "db": 1094,
    "fb_post_id": "1410429232164439_122106497301577392",
    "publish_at": "2026-12-17T13:00:00+00:00",
-   "uk_time": "Thu 17 Dec 13:00"
+   "uk_time": "Thu 17 Dec 13:00",
+   "media_id": "17984828313137699",
+   "published_at": "2026-12-17T13:00:38.446702+00:00",
+   "note": "found already on Instagram; not posted again"
   },
   {
    "id": "20261217-1700-1303",
