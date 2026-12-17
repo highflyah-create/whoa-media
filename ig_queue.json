@@ -1093,7 +1093,7 @@
     "media/20261217-1700-1303/slide2.jpg",
     "media/20261217-1700-1303/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Alpaca",
    "db": 1303,
    "fb_post_id": "1410429232164439_122106520695577392",
@@ -1104,7 +1104,10 @@
    "claim_id": "f3d2636eb920",
    "run": "50108027678",
    "container": "17910031515395208",
-   "publish_called_at": "2026-12-17T17:00:42.039127+00:00"
+   "publish_called_at": "2026-12-17T17:00:42.039127+00:00",
+   "media_id": "18121834976597402",
+   "published_at": "2026-12-17T17:00:18.084789+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261217-2100-1423",
