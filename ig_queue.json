@@ -1093,12 +1093,16 @@
     "media/20261217-1700-1303/slide2.jpg",
     "media/20261217-1700-1303/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Alpaca",
    "db": 1303,
    "fb_post_id": "1410429232164439_122106520695577392",
    "publish_at": "2026-12-17T17:00:00+00:00",
-   "uk_time": "Thu 17 Dec 17:00"
+   "uk_time": "Thu 17 Dec 17:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-17T17:00:20.574689+00:00",
+   "claim_id": "f3d2636eb920",
+   "run": "50108027678"
   },
   {
    "id": "20261217-2100-1423",
