@@ -1039,7 +1039,7 @@
     "media/20261217-0900-978/slide2.jpg",
     "media/20261217-0900-978/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Great blue heron",
    "db": 978,
    "fb_post_id": "1410429232164439_122106497079577392",
@@ -1050,7 +1050,10 @@
    "claim_id": "62bd0f578f9e",
    "run": "50015727038",
    "container": "17909914221395208",
-   "publish_called_at": "2026-12-17T09:00:39.798456+00:00"
+   "publish_called_at": "2026-12-17T09:00:39.798456+00:00",
+   "media_id": "18142258339659828",
+   "published_at": "2026-12-17T09:00:17.856624+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261217-1300-1094",
