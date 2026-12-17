@@ -1039,12 +1039,16 @@
     "media/20261217-0900-978/slide2.jpg",
     "media/20261217-0900-978/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Great blue heron",
    "db": 978,
    "fb_post_id": "1410429232164439_122106497079577392",
    "publish_at": "2026-12-17T09:00:00+00:00",
-   "uk_time": "Thu 17 Dec 09:00"
+   "uk_time": "Thu 17 Dec 09:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-17T09:00:19.303463+00:00",
+   "claim_id": "62bd0f578f9e",
+   "run": "50015727038"
   },
   {
    "id": "20261217-1300-1094",
