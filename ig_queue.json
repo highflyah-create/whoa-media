@@ -1156,12 +1156,15 @@
     "media/20261218-0900-1181/slide2.jpg",
     "media/20261218-0900-1181/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "published",
    "title": "San Francisco cable car system",
    "db": 1181,
    "fb_post_id": "1410429232164439_122107636803577392",
    "publish_at": "2026-12-18T09:00:00+00:00",
-   "uk_time": "Fri 18 Dec 09:00"
+   "uk_time": "Fri 18 Dec 09:00",
+   "media_id": "17936383968165201",
+   "published_at": "2026-12-18T09:00:39.827820+00:00",
+   "note": "found already on Instagram; not posted again"
   },
   {
    "id": "20261218-1300-1256",
