@@ -1245,43 +1245,89 @@
    "fb_post_id": "1410429232164439_122107644219577392",
    "publish_at": "2026-12-18T21:00:00+00:00",
    "uk_time": "Fri 18 Dec 21:00"
+  },
+  {
+   "id": "20261219-0900-1191",
+   "caption": "Landing a U-2 takes a second pilot in a car.\n\nThe same design that makes this plane such a remarkable performer also makes it hard to fly.\n\nWould you dare to land a U-2? 👇\n\n#LockheedU2 #Engineering #Aviation #DidYouKnow #Cars",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261219-0900-1191/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261219-0900-1191/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261219-0900-1191/slide3.jpg"
+   ],
+   "paths": [
+    "media/20261219-0900-1191/slide1.jpg",
+    "media/20261219-0900-1191/slide2.jpg",
+    "media/20261219-0900-1191/slide3.jpg"
+   ],
+   "status": "pending",
+   "title": "Lockheed U-2",
+   "db": 1191,
+   "fb_post_id": "1410429232164439_122108149893577392",
+   "publish_at": "2026-12-19T09:00:00+00:00",
+   "uk_time": "Sat 19 Dec 09:00"
+  },
+  {
+   "id": "20261219-1300-1261",
+   "caption": "A collision stripped over half the mass from a smaller galaxy.\n\nIt hit Andromeda and helped create the galaxy's ring structures.\n\nHave you ever spotted Andromeda in the sky? 👇\n\n#Galaxy #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261219-1300-1261/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261219-1300-1261/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261219-1300-1261/slide3.jpg"
+   ],
+   "paths": [
+    "media/20261219-1300-1261/slide1.jpg",
+    "media/20261219-1300-1261/slide2.jpg",
+    "media/20261219-1300-1261/slide3.jpg"
+   ],
+   "status": "pending",
+   "title": "Andromeda Galaxy",
+   "db": 1261,
+   "fb_post_id": "1410429232164439_122108150043577392",
+   "publish_at": "2026-12-19T13:00:00+00:00",
+   "uk_time": "Sat 19 Dec 13:00"
+  },
+  {
+   "id": "20261219-1700-1647",
+   "caption": "Americans spent more on games last month than any November before.\n\nThe old November high of $6.97B had stood since 2020. GTA and Zelda together pushed it to $7.14B.\n\nIs GTA VI worth all the hype? 👇\n\n#GTAVI #Money #Business #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261219-1700-1647/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261219-1700-1647/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261219-1700-1647/slide3.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261219-1700-1647/slide4.jpg"
+   ],
+   "paths": [
+    "media/20261219-1700-1647/slide1.jpg",
+    "media/20261219-1700-1647/slide2.jpg",
+    "media/20261219-1700-1647/slide3.jpg",
+    "media/20261219-1700-1647/slide4.jpg"
+   ],
+   "status": "pending",
+   "title": "GTA VI had the biggest game launch in US history",
+   "db": 1647,
+   "fb_post_id": "1410429232164439_122108154159577392",
+   "publish_at": "2026-12-19T17:00:00+00:00",
+   "uk_time": "Sat 19 Dec 17:00"
+  },
+  {
+   "id": "20261219-2100-1369",
+   "caption": "No parrot species on Earth is longer than this blue one.\n\nThe World Parrot Trust says pet ones shouldn't live permanently indoors and need a 15 metre enclosure for part of the year.\n\nCould you share your home with one? 👇\n\n#HyacinthMacaw #Facts #MindBlown #DidYouKnow #FunFacts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261219-2100-1369/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261219-2100-1369/slide2.jpg"
+   ],
+   "paths": [
+    "media/20261219-2100-1369/slide1.jpg",
+    "media/20261219-2100-1369/slide2.jpg"
+   ],
+   "status": "pending",
+   "title": "Hyacinth macaw",
+   "db": 1369,
+   "fb_post_id": "1410429232164439_122108154285577392",
+   "publish_at": "2026-12-19T21:00:00+00:00",
+   "uk_time": "Sat 19 Dec 21:00"
   }
  ],
  "bank": [
-  {
-   "id": "bank-1191",
-   "caption": "Landing a U-2 takes a second pilot in a car.\n\nThe same design that makes this plane such a remarkable performer also makes it hard to fly.\n\nWould you dare to land a U-2? 👇\n\n#LockheedU2 #Engineering #Aviation #DidYouKnow #Cars",
-   "images": [
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1191/slide1.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1191/slide2.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1191/slide3.jpg"
-   ],
-   "paths": [
-    "media/bank-1191/slide1.jpg",
-    "media/bank-1191/slide2.jpg",
-    "media/bank-1191/slide3.jpg"
-   ],
-   "status": "bank",
-   "title": "Lockheed U-2",
-   "db": 1191
-  },
-  {
-   "id": "bank-1261",
-   "caption": "A collision stripped over half the mass from a smaller galaxy.\n\nIt hit Andromeda and helped create the galaxy's ring structures.\n\nHave you ever spotted Andromeda in the sky? 👇\n\n#Galaxy #WeirdFacts #MindBlown #DidYouKnow #Facts",
-   "images": [
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1261/slide1.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1261/slide2.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1261/slide3.jpg"
-   ],
-   "paths": [
-    "media/bank-1261/slide1.jpg",
-    "media/bank-1261/slide2.jpg",
-    "media/bank-1261/slide3.jpg"
-   ],
-   "status": "bank",
-   "title": "Andromeda Galaxy",
-   "db": 1261
-  },
   {
    "id": "bank-1274",
    "caption": "It steers with its front wheels, on land and in water.\n\nThat made the Amphicar less nimble than a conventional boat. It launched at the 1961 New York Auto Show.\n\nWould you drive an Amphicar across a lake? 👇\n\n#Amphicar #Engineering #Cars #DidYouKnow #Ships",
@@ -1315,6 +1361,40 @@
    "status": "bank",
    "title": "Quokka",
    "db": 1293
+  },
+  {
+   "id": "bank-1336",
+   "caption": "These little seabirds dig their own nurseries into clifftops.\n\nAfter autumn and winter out on the cold open ocean, they head back to the coast in spring.\n\nHave you ever seen a puffin in real life? 👇\n\n#AtlanticPuffin #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1336/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1336/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1336/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-1336/slide1.jpg",
+    "media/bank-1336/slide2.jpg",
+    "media/bank-1336/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Atlantic puffin",
+   "db": 1336
+  },
+  {
+   "id": "bank-1350",
+   "caption": "Farmers once used concrete to stop a \"troll\" toppling over.\n\nThe 15 m basalt stack stands off northwest Iceland, where the sea has been eating away at it.\n\nTroll or dragon: what do you see? 👇\n\n#WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1350/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1350/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1350/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-1350/slide1.jpg",
+    "media/bank-1350/slide2.jpg",
+    "media/bank-1350/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Hvítserkur",
+   "db": 1350
   }
  ],
  "times": [
