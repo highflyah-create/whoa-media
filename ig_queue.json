@@ -1209,7 +1209,7 @@
     "media/20261218-1700-1358/slide2.jpg",
     "media/20261218-1700-1358/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Belfry of Bruges",
    "db": 1358,
    "fb_post_id": "1410429232164439_122107644063577392",
@@ -1220,7 +1220,10 @@
    "claim_id": "42832a8c5a2b",
    "run": "50344303869",
    "container": "17910331269395208",
-   "publish_called_at": "2026-12-18T17:00:46.602039+00:00"
+   "publish_called_at": "2026-12-18T17:00:46.602039+00:00",
+   "media_id": "17917008789596145",
+   "published_at": "2026-12-18T17:00:21.820084+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261218-2100-1430",
