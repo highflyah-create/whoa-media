@@ -1179,7 +1179,7 @@
     "media/20261218-1300-1256/slide2.jpg",
     "media/20261218-1300-1256/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Pinwheel Galaxy",
    "db": 1256,
    "fb_post_id": "1410429232164439_122107636971577392",
@@ -1190,7 +1190,10 @@
    "claim_id": "4cd587f3a8f9",
    "run": "50300368132",
    "container": "17910261477395208",
-   "publish_called_at": "2026-12-18T13:00:42.052669+00:00"
+   "publish_called_at": "2026-12-18T13:00:42.052669+00:00",
+   "media_id": "17922809196469719",
+   "published_at": "2026-12-18T13:00:20.965205+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261218-1700-1358",
