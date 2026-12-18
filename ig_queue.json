@@ -1239,12 +1239,16 @@
     "media/20261218-2100-1430/slide2.jpg",
     "media/20261218-2100-1430/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Boeing 777X",
    "db": 1430,
    "fb_post_id": "1410429232164439_122107644219577392",
    "publish_at": "2026-12-18T21:00:00+00:00",
-   "uk_time": "Fri 18 Dec 21:00"
+   "uk_time": "Fri 18 Dec 21:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-18T21:00:23.709419+00:00",
+   "claim_id": "70487274d811",
+   "run": "50387280408"
   },
   {
    "id": "20261219-0900-1191",
