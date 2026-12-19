@@ -1359,12 +1359,16 @@
     "media/20261219-2100-1369/slide1.jpg",
     "media/20261219-2100-1369/slide2.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Hyacinth macaw",
    "db": 1369,
    "fb_post_id": "1410429232164439_122108154285577392",
    "publish_at": "2026-12-19T21:00:00+00:00",
-   "uk_time": "Sat 19 Dec 21:00"
+   "uk_time": "Sat 19 Dec 21:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-19T21:00:23.485469+00:00",
+   "claim_id": "55164c50bc63",
+   "run": "50539061641"
   },
   {
    "id": "20261220-0900-1274",
