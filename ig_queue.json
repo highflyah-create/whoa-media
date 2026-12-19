@@ -1359,7 +1359,7 @@
     "media/20261219-2100-1369/slide1.jpg",
     "media/20261219-2100-1369/slide2.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Hyacinth macaw",
    "db": 1369,
    "fb_post_id": "1410429232164439_122108154285577392",
@@ -1370,7 +1370,10 @@
    "claim_id": "55164c50bc63",
    "run": "50539061641",
    "container": "17910685647395208",
-   "publish_called_at": "2026-12-19T21:00:50.867479+00:00"
+   "publish_called_at": "2026-12-19T21:00:50.867479+00:00",
+   "media_id": "18667668394023036",
+   "published_at": "2026-12-19T21:00:21.354063+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261220-0900-1274",
