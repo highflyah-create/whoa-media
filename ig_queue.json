@@ -1299,12 +1299,16 @@
     "media/20261219-1300-1261/slide2.jpg",
     "media/20261219-1300-1261/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Andromeda Galaxy",
    "db": 1261,
    "fb_post_id": "1410429232164439_122108150043577392",
    "publish_at": "2026-12-19T13:00:00+00:00",
-   "uk_time": "Sat 19 Dec 13:00"
+   "uk_time": "Sat 19 Dec 13:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-19T13:00:35.236236+00:00",
+   "claim_id": "2dddc3dcabe4",
+   "run": "50490377783"
   },
   {
    "id": "20261219-1700-1647",
