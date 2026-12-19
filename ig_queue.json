@@ -1299,7 +1299,7 @@
     "media/20261219-1300-1261/slide2.jpg",
     "media/20261219-1300-1261/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Andromeda Galaxy",
    "db": 1261,
    "fb_post_id": "1410429232164439_122108150043577392",
@@ -1310,7 +1310,10 @@
    "claim_id": "2dddc3dcabe4",
    "run": "50490377783",
    "container": "17910565473395208",
-   "publish_called_at": "2026-12-19T13:00:56.946762+00:00"
+   "publish_called_at": "2026-12-19T13:00:56.946762+00:00",
+   "media_id": "18040308965668763",
+   "published_at": "2026-12-19T13:00:33.651174+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261219-1700-1647",
