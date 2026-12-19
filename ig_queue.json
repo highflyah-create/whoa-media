@@ -1331,12 +1331,16 @@
     "media/20261219-1700-1647/slide3.jpg",
     "media/20261219-1700-1647/slide4.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "GTA VI had the biggest game launch in US history",
    "db": 1647,
    "fb_post_id": "1410429232164439_122108154159577392",
    "publish_at": "2026-12-19T17:00:00+00:00",
-   "uk_time": "Sat 19 Dec 17:00"
+   "uk_time": "Sat 19 Dec 17:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-19T17:00:19.506772+00:00",
+   "claim_id": "745790b9af6e",
+   "run": "50514383959"
   },
   {
    "id": "20261219-2100-1369",
