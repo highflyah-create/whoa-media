@@ -1269,7 +1269,7 @@
     "media/20261219-0900-1191/slide2.jpg",
     "media/20261219-0900-1191/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Lockheed U-2",
    "db": 1191,
    "fb_post_id": "1410429232164439_122108149893577392",
@@ -1280,7 +1280,10 @@
    "claim_id": "6dcd7c121fde",
    "run": "50468171953",
    "container": "17910516495395208",
-   "publish_called_at": "2026-12-19T09:00:46.523433+00:00"
+   "publish_called_at": "2026-12-19T09:00:46.523433+00:00",
+   "media_id": "18205745452379705",
+   "published_at": "2026-12-19T09:00:20.943884+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261219-1300-1261",
