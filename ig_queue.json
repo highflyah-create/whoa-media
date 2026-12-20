@@ -1419,7 +1419,7 @@
     "media/20261220-1300-1293/slide2.jpg",
     "media/20261220-1300-1293/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Quokka",
    "db": 1293,
    "fb_post_id": "1410429232164439_122108554419577392",
@@ -1430,7 +1430,10 @@
    "claim_id": "5634f34105b5",
    "run": "50628344239",
    "container": "17910892779395208",
-   "publish_called_at": "2026-12-20T13:00:38.445548+00:00"
+   "publish_called_at": "2026-12-20T13:00:38.445548+00:00",
+   "media_id": "18029423105868704",
+   "published_at": "2026-12-20T13:00:17.981888+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261220-1700-1717",
