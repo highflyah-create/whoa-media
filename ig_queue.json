@@ -1449,7 +1449,7 @@
     "media/20261220-1700-1717/slide2.jpg",
     "media/20261220-1700-1717/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
    "db": 1717,
    "fb_post_id": "1410429232164439_122108563335577392",
@@ -1460,7 +1460,10 @@
    "claim_id": "762f82531da7",
    "run": "50653740573",
    "container": "17910965985395208",
-   "publish_called_at": "2026-12-20T17:00:45.203217+00:00"
+   "publish_called_at": "2026-12-20T17:00:45.203217+00:00",
+   "media_id": "18109399106376357",
+   "published_at": "2026-12-20T17:00:20.301050+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261220-2100-1396",
