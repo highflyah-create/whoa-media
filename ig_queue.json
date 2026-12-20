@@ -1389,7 +1389,7 @@
     "media/20261220-0900-1274/slide2.jpg",
     "media/20261220-0900-1274/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Amphicar",
    "db": 1274,
    "fb_post_id": "1410429232164439_122108554245577392",
@@ -1400,7 +1400,10 @@
    "claim_id": "3f39af6f3997",
    "run": "50610975033",
    "container": "17910852324395208",
-   "publish_called_at": "2026-12-20T10:04:01.881316+00:00"
+   "publish_called_at": "2026-12-20T10:04:01.881316+00:00",
+   "media_id": "18135219250871944",
+   "published_at": "2026-12-20T10:03:36.022465+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261220-1300-1293",
