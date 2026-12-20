@@ -1479,12 +1479,16 @@
     "media/20261220-2100-1396/slide2.jpg",
     "media/20261220-2100-1396/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Grey-headed flying fox",
    "db": 1396,
    "fb_post_id": "1410429232164439_122108563503577392",
    "publish_at": "2026-12-20T21:00:00+00:00",
-   "uk_time": "Sun 20 Dec 21:00"
+   "uk_time": "Sun 20 Dec 21:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-20T21:00:19.068403+00:00",
+   "claim_id": "09a0a166e3a7",
+   "run": "50679229685"
   },
   {
    "id": "20261221-0900-1336",
