@@ -1509,7 +1509,7 @@
     "media/20261221-0900-1336/slide2.jpg",
     "media/20261221-0900-1336/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Atlantic puffin",
    "db": 1336,
    "fb_post_id": "1410429232164439_122109037299577392",
@@ -1520,7 +1520,10 @@
    "claim_id": "34876bbf7f7b",
    "run": "50791261631",
    "container": "17911187130395208",
-   "publish_called_at": "2026-12-21T11:32:44.445418+00:00"
+   "publish_called_at": "2026-12-21T11:32:44.445418+00:00",
+   "media_id": "18583839916072987",
+   "published_at": "2026-12-21T11:32:20.717826+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261221-1300-1431",
