@@ -1605,26 +1605,89 @@
    "fb_post_id": "1410429232164439_122109041457577392",
    "publish_at": "2026-12-21T21:00:00+00:00",
    "uk_time": "Mon 21 Dec 21:00"
+  },
+  {
+   "id": "20261222-0900-1350",
+   "caption": "Farmers once used concrete to stop a \"troll\" toppling over.\n\nThe 15 m basalt stack stands off northwest Iceland, where the sea has been eating away at it.\n\nTroll or dragon: what do you see? 👇\n\n#WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261222-0900-1350/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261222-0900-1350/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261222-0900-1350/slide3.jpg"
+   ],
+   "paths": [
+    "media/20261222-0900-1350/slide1.jpg",
+    "media/20261222-0900-1350/slide2.jpg",
+    "media/20261222-0900-1350/slide3.jpg"
+   ],
+   "status": "pending",
+   "title": "Hvítserkur",
+   "db": 1350,
+   "fb_post_id": "1410429232164439_122109441723577392",
+   "publish_at": "2026-12-22T09:00:00+00:00",
+   "uk_time": "Tue 22 Dec 09:00"
+  },
+  {
+   "id": "20261222-1300-1436",
+   "caption": "Astronomers once studied space from inside an airliner's cabin.\n\nTheir ride was a shortened Boeing 747, a model that never sold as well as Boeing hoped.\n\nWould you work in a flying observatory? 👇\n\n#Boeing #Engineering #Aviation #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261222-1300-1436/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261222-1300-1436/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261222-1300-1436/slide3.jpg"
+   ],
+   "paths": [
+    "media/20261222-1300-1436/slide1.jpg",
+    "media/20261222-1300-1436/slide2.jpg",
+    "media/20261222-1300-1436/slide3.jpg"
+   ],
+   "status": "pending",
+   "title": "Boeing 747SP",
+   "db": 1436,
+   "fb_post_id": "1410429232164439_122109442269577392",
+   "publish_at": "2026-12-22T13:00:00+00:00",
+   "uk_time": "Tue 22 Dec 13:00"
+  },
+  {
+   "id": "20261222-1700-1564",
+   "caption": "Newell was ready to fund Half-Life 2 himself.\n\nHis team got a virtually unlimited budget. The goal talked about? The best PC game of all time.\n\nShould more games get made with no deadline? 👇\n\n#HalfLife2 #Gaming #VideoGames #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261222-1700-1564/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261222-1700-1564/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261222-1700-1564/slide3.jpg"
+   ],
+   "paths": [
+    "media/20261222-1700-1564/slide1.jpg",
+    "media/20261222-1700-1564/slide2.jpg",
+    "media/20261222-1700-1564/slide3.jpg"
+   ],
+   "status": "pending",
+   "title": "Half-Life 2",
+   "db": 1564,
+   "fb_post_id": "1410429232164439_122109448701577392",
+   "publish_at": "2026-12-22T17:00:00+00:00",
+   "uk_time": "Tue 22 Dec 17:00"
+  },
+  {
+   "id": "20261222-2100-1604",
+   "caption": "This one town built 17 Catholic churches over the centuries.\n\nTwo Orthodox churches went up too, on a cape beneath St Ilija hill.\n\nWould you swap your town for Perast? 👇\n\n#Perast #Facts #MindBlown #DidYouKnow #FunFacts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261222-2100-1604/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261222-2100-1604/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/20261222-2100-1604/slide3.jpg"
+   ],
+   "paths": [
+    "media/20261222-2100-1604/slide1.jpg",
+    "media/20261222-2100-1604/slide2.jpg",
+    "media/20261222-2100-1604/slide3.jpg"
+   ],
+   "status": "pending",
+   "title": "Perast",
+   "db": 1604,
+   "fb_post_id": "1410429232164439_122109448869577392",
+   "publish_at": "2026-12-22T21:00:00+00:00",
+   "uk_time": "Tue 22 Dec 21:00"
   }
  ],
  "bank": [
-  {
-   "id": "bank-1350",
-   "caption": "Farmers once used concrete to stop a \"troll\" toppling over.\n\nThe 15 m basalt stack stands off northwest Iceland, where the sea has been eating away at it.\n\nTroll or dragon: what do you see? 👇\n\n#WeirdFacts #MindBlown #DidYouKnow #Facts",
-   "images": [
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1350/slide1.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1350/slide2.jpg",
-    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1350/slide3.jpg"
-   ],
-   "paths": [
-    "media/bank-1350/slide1.jpg",
-    "media/bank-1350/slide2.jpg",
-    "media/bank-1350/slide3.jpg"
-   ],
-   "status": "bank",
-   "title": "Hvítserkur",
-   "db": 1350
-  },
   {
    "id": "bank-1354",
    "caption": "This antelope was declared extinct in the wild.\n\nNamed after a curved sword, the scimitar oryx stands just over 1 m at the shoulder and is made for the desert.\n\nHow long could you last in a desert? 👇\n\n#ScimitarOryx #WeirdFacts #MindBlown #DidYouKnow #Facts",
@@ -1675,6 +1738,23 @@
    "status": "bank",
    "title": "Anchusa officinalis",
    "db": 1395
+  },
+  {
+   "id": "bank-1457",
+   "caption": "The A-10 was designed around its gun.\n\nIt can operate from airstrips close to the front lines, and its simple design means maintenance needs minimal facilities.\n\nWould you fly an A-10 close to the front? 👇\n\n#Engineering #Machines #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1457/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1457/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-1457/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-1457/slide1.jpg",
+    "media/bank-1457/slide2.jpg",
+    "media/bank-1457/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Fairchild Republic A-10 Thunderbolt II",
+   "db": 1457
   }
  ],
  "times": [
