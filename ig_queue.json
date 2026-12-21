@@ -1539,12 +1539,16 @@
     "media/20261221-1300-1431/slide2.jpg",
     "media/20261221-1300-1431/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Canadair CL-415",
    "db": 1431,
    "fb_post_id": "1410429232164439_122109037467577392",
    "publish_at": "2026-12-21T13:00:00+00:00",
-   "uk_time": "Mon 21 Dec 13:00"
+   "uk_time": "Mon 21 Dec 13:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-21T13:00:20.256638+00:00",
+   "claim_id": "2c291c65b958",
+   "run": "50806048781"
   },
   {
    "id": "20261221-1700-1447",
