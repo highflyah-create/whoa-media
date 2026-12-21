@@ -1509,12 +1509,16 @@
     "media/20261221-0900-1336/slide2.jpg",
     "media/20261221-0900-1336/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Atlantic puffin",
    "db": 1336,
    "fb_post_id": "1410429232164439_122109037299577392",
    "publish_at": "2026-12-21T09:00:00+00:00",
-   "uk_time": "Mon 21 Dec 09:00"
+   "uk_time": "Mon 21 Dec 09:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-21T11:32:23.162466+00:00",
+   "claim_id": "34876bbf7f7b",
+   "run": "50791261631"
   },
   {
    "id": "20261221-1300-1431",
