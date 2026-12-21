@@ -1599,7 +1599,7 @@
     "media/20261221-2100-1569/slide2.jpg",
     "media/20261221-2100-1569/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Palm House, Kew Gardens",
    "db": 1569,
    "fb_post_id": "1410429232164439_122109041457577392",
@@ -1610,7 +1610,10 @@
    "claim_id": "f25ab5cf1ecd",
    "run": "50897857825",
    "container": "17911347582395208",
-   "publish_called_at": "2026-12-21T21:00:45.103498+00:00"
+   "publish_called_at": "2026-12-21T21:00:45.103498+00:00",
+   "media_id": "18135719467831845",
+   "published_at": "2026-12-21T21:00:18.895712+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261222-0900-1350",
