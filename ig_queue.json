@@ -1568,7 +1568,7 @@
     "media/20261221-1700-1447/slide2.jpg",
     "media/20261221-1700-1447/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "God of War Ragnarök",
    "db": 1447,
    "fb_post_id": "1410429232164439_122109041115577392",
@@ -1579,7 +1579,10 @@
    "claim_id": "fd9df0055579",
    "run": "50858772443",
    "container": "17911286574395208",
-   "publish_called_at": "2026-12-21T17:32:24.285556+00:00"
+   "publish_called_at": "2026-12-21T17:32:24.285556+00:00",
+   "media_id": "18123257566798865",
+   "published_at": "2026-12-21T17:31:57.377182+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261221-2100-1569",
