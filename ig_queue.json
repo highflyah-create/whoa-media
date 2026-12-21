@@ -1568,12 +1568,16 @@
     "media/20261221-1700-1447/slide2.jpg",
     "media/20261221-1700-1447/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "God of War Ragnarök",
    "db": 1447,
    "fb_post_id": "1410429232164439_122109041115577392",
    "publish_at": "2026-12-21T17:00:00+00:00",
-   "uk_time": "Mon 21 Dec 17:00"
+   "uk_time": "Mon 21 Dec 17:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-21T17:32:00.106282+00:00",
+   "claim_id": "fd9df0055579",
+   "run": "50858772443"
   },
   {
    "id": "20261221-2100-1569",
