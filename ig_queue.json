@@ -1719,12 +1719,16 @@
     "media/20261222-2100-1604/slide2.jpg",
     "media/20261222-2100-1604/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Perast",
    "db": 1604,
    "fb_post_id": "1410429232164439_122109448869577392",
    "publish_at": "2026-12-22T21:00:00+00:00",
-   "uk_time": "Tue 22 Dec 21:00"
+   "uk_time": "Tue 22 Dec 21:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-22T21:00:39.851217+00:00",
+   "claim_id": "5b90c141fa7f",
+   "run": "51168500596"
   },
   {
    "id": "20261223-0900-1354",
