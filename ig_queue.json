@@ -1689,7 +1689,7 @@
     "media/20261222-1700-1564/slide2.jpg",
     "media/20261222-1700-1564/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Half-Life 2",
    "db": 1564,
    "fb_post_id": "1410429232164439_122109448701577392",
@@ -1700,7 +1700,10 @@
    "claim_id": "c53ea500f0fa",
    "run": "51116842396",
    "container": "17911614879395208",
-   "publish_called_at": "2026-12-22T17:00:45.378761+00:00"
+   "publish_called_at": "2026-12-22T17:00:45.378761+00:00",
+   "media_id": "18145143406716479",
+   "published_at": "2026-12-22T17:00:21.716504+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261222-2100-1604",
