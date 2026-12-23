@@ -1749,12 +1749,16 @@
     "media/20261223-0900-1354/slide2.jpg",
     "media/20261223-0900-1354/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Scimitar oryx",
    "db": 1354,
    "fb_post_id": "1410429232164439_122109800811577392",
    "publish_at": "2026-12-23T09:00:00+00:00",
-   "uk_time": "Wed 23 Dec 09:00"
+   "uk_time": "Wed 23 Dec 09:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-23T09:00:30.211078+00:00",
+   "claim_id": "df0fa5f13572",
+   "run": "51292588398"
   },
   {
    "id": "20261223-1300-1457",
