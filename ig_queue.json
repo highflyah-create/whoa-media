@@ -1809,7 +1809,7 @@
     "media/20261223-1700-1828/slide2.jpg",
     "media/20261223-1700-1828/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Sarracenia purpurea",
    "db": 1828,
    "fb_post_id": "1410429232164439_122109805107577392",
@@ -1820,7 +1820,10 @@
    "claim_id": "f16ced1f78d6",
    "run": "51388584004",
    "container": "17911940307395208",
-   "publish_called_at": "2026-12-23T17:00:46.995418+00:00"
+   "publish_called_at": "2026-12-23T17:00:46.995418+00:00",
+   "media_id": "18142974361628995",
+   "published_at": "2026-12-23T17:00:23.665591+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261223-2100-1367",
