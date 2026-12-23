@@ -1778,12 +1778,16 @@
     "media/20261223-1300-1457/slide2.jpg",
     "media/20261223-1300-1457/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Fairchild Republic A-10 Thunderbolt II",
    "db": 1457,
    "fb_post_id": "1410429232164439_122109801315577392",
    "publish_at": "2026-12-23T13:00:00+00:00",
-   "uk_time": "Wed 23 Dec 13:00"
+   "uk_time": "Wed 23 Dec 13:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-23T13:00:20.840119+00:00",
+   "claim_id": "4437e8c937b0",
+   "run": "51338299627"
   },
   {
    "id": "20261223-1700-1828",
