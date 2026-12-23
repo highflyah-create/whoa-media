@@ -1838,7 +1838,7 @@
     "media/20261223-2100-1367/slide2.jpg",
     "media/20261223-2100-1367/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Egyptian goose",
    "db": 1367,
    "fb_post_id": "1410429232164439_122109805269577392",
@@ -1849,7 +1849,10 @@
    "claim_id": "d26e09c2d43d",
    "run": "51436884478",
    "container": "17911990896395208",
-   "publish_called_at": "2026-12-23T21:00:42.255476+00:00"
+   "publish_called_at": "2026-12-23T21:00:42.255476+00:00",
+   "media_id": "18134024059854750",
+   "published_at": "2026-12-23T21:00:18.563738+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261224-0900-1395",
