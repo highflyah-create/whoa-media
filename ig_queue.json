@@ -1838,12 +1838,16 @@
     "media/20261223-2100-1367/slide2.jpg",
     "media/20261223-2100-1367/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Egyptian goose",
    "db": 1367,
    "fb_post_id": "1410429232164439_122109805269577392",
    "publish_at": "2026-12-23T21:00:00+00:00",
-   "uk_time": "Wed 23 Dec 21:00"
+   "uk_time": "Wed 23 Dec 21:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-23T21:00:21.128639+00:00",
+   "claim_id": "d26e09c2d43d",
+   "run": "51436884478"
   },
   {
    "id": "20261224-0900-1395",
