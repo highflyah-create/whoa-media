@@ -1929,12 +1929,16 @@
     "media/20261224-1700-1862/slide2.jpg",
     "media/20261224-1700-1862/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Braille",
    "db": 1862,
    "fb_post_id": "1410429232164439_122110163031577392",
    "publish_at": "2026-12-24T17:00:00+00:00",
-   "uk_time": "Thu 24 Dec 17:00"
+   "uk_time": "Thu 24 Dec 17:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-24T17:00:21.641295+00:00",
+   "claim_id": "3404abcea8ca",
+   "run": "51629970848"
   },
   {
    "id": "20261224-2100-1871",
