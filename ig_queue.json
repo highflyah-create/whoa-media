@@ -1869,7 +1869,7 @@
     "media/20261224-0900-1395/slide2.jpg",
     "media/20261224-0900-1395/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Anchusa officinalis",
    "db": 1395,
    "fb_post_id": "1410429232164439_122110159905577392",
@@ -1880,7 +1880,10 @@
    "claim_id": "654f82f881ef",
    "run": "51550839428",
    "container": "17912112504395208",
-   "publish_called_at": "2026-12-24T09:00:54.890875+00:00"
+   "publish_called_at": "2026-12-24T09:00:54.890875+00:00",
+   "media_id": "17976077259197681",
+   "published_at": "2026-12-24T09:00:20.392290+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261224-1300-1690",
