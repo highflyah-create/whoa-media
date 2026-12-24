@@ -1959,12 +1959,16 @@
     "media/20261224-2100-1871/slide2.jpg",
     "media/20261224-2100-1871/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Danube Delta",
    "db": 1871,
    "fb_post_id": "1410429232164439_122110163181577392",
    "publish_at": "2026-12-24T21:00:00+00:00",
-   "uk_time": "Thu 24 Dec 21:00"
+   "uk_time": "Thu 24 Dec 21:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-24T21:00:34.094101+00:00",
+   "claim_id": "16c83ee7ca56",
+   "run": "51666075968"
   },
   {
    "id": "20261225-0900-1460",
