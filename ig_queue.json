@@ -1899,7 +1899,7 @@
     "media/20261224-1300-1690/slide2.jpg",
     "media/20261224-1300-1690/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "HMS Queen Elizabeth (R08)",
    "db": 1690,
    "fb_post_id": "1410429232164439_122110160073577392",
@@ -1910,7 +1910,10 @@
    "claim_id": "91f56ac9145b",
    "run": "51590127414",
    "container": "17912166414395208",
-   "publish_called_at": "2026-12-24T13:00:45.826896+00:00"
+   "publish_called_at": "2026-12-24T13:00:45.826896+00:00",
+   "media_id": "18083475818433247",
+   "published_at": "2026-12-24T13:00:19.670837+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261224-1700-1862",
