@@ -2078,7 +2078,7 @@
     "media/20261225-2100-1884/slide2.jpg",
     "media/20261225-2100-1884/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "El Tatio",
    "db": 1884,
    "fb_post_id": "1410429232164439_122110486005577392",
@@ -2089,7 +2089,10 @@
    "claim_id": "6a3272323f44",
    "run": "51847240833",
    "container": "17912543523395208",
-   "publish_called_at": "2026-12-25T21:00:57.531754+00:00"
+   "publish_called_at": "2026-12-25T21:00:57.531754+00:00",
+   "media_id": "18362690599268829",
+   "published_at": "2026-12-25T21:00:22.879582+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261226-0900-1490",
