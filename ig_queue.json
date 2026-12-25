@@ -1989,7 +1989,7 @@
     "media/20261225-0900-1460/slide2.jpg",
     "media/20261225-0900-1460/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Denver International Airport",
    "db": 1460,
    "fb_post_id": "1410429232164439_122110481583577392",
@@ -2000,7 +2000,10 @@
    "claim_id": "ec092106b9f9",
    "run": "51759351428",
    "container": "17912410263395208",
-   "publish_called_at": "2026-12-25T09:00:48.569457+00:00"
+   "publish_called_at": "2026-12-25T09:00:48.569457+00:00",
+   "media_id": "18240321895325117",
+   "published_at": "2026-12-25T09:00:20.078416+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261225-1300-1881",
