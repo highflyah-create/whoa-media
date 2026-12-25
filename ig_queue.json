@@ -2018,7 +2018,7 @@
     "media/20261225-1300-1881/slide2.jpg",
     "media/20261225-1300-1881/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Atacama Desert",
    "db": 1881,
    "fb_post_id": "1410429232164439_122110481751577392",
@@ -2029,7 +2029,10 @@
    "claim_id": "90b23edaf145",
    "run": "51788892590",
    "container": "17912452590395208",
-   "publish_called_at": "2026-12-25T13:00:56.288392+00:00"
+   "publish_called_at": "2026-12-25T13:00:56.288392+00:00",
+   "media_id": "18133644215512231",
+   "published_at": "2026-12-25T13:00:20.942363+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261225-1700-1461",
