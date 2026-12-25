@@ -2078,12 +2078,16 @@
     "media/20261225-2100-1884/slide2.jpg",
     "media/20261225-2100-1884/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "El Tatio",
    "db": 1884,
    "fb_post_id": "1410429232164439_122110486005577392",
    "publish_at": "2026-12-25T21:00:00+00:00",
-   "uk_time": "Fri 25 Dec 21:00"
+   "uk_time": "Fri 25 Dec 21:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-25T21:00:25.280610+00:00",
+   "claim_id": "6a3272323f44",
+   "run": "51847240833"
   },
   {
    "id": "20261226-0900-1490",
