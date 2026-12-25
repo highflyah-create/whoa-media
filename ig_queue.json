@@ -2049,7 +2049,7 @@
     "media/20261225-1700-1461/slide2.jpg",
     "media/20261225-1700-1461/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Château Frontenac",
    "db": 1461,
    "fb_post_id": "1410429232164439_122110485855577392",
@@ -2060,7 +2060,10 @@
    "claim_id": "59a5d820a405",
    "run": "51818431785",
    "container": "17912508966395208",
-   "publish_called_at": "2026-12-25T17:00:56.043290+00:00"
+   "publish_called_at": "2026-12-25T17:00:56.043290+00:00",
+   "media_id": "18134441875850214",
+   "published_at": "2026-12-25T17:00:23.407478+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261225-2100-1884",
