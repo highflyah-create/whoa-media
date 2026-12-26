@@ -2109,7 +2109,7 @@
     "media/20261226-0900-1490/slide2.jpg",
     "media/20261226-0900-1490/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Clarkia pulchella",
    "db": 1490,
    "fb_post_id": "1410429232164439_122110821501577392",
@@ -2120,7 +2120,10 @@
    "claim_id": "356051add3b5",
    "run": "51925155297",
    "container": "17912646057395208",
-   "publish_called_at": "2026-12-26T09:00:42.245347+00:00"
+   "publish_called_at": "2026-12-26T09:00:42.245347+00:00",
+   "media_id": "18125033218758425",
+   "published_at": "2026-12-26T09:00:19.970077+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261226-1300-1889",
