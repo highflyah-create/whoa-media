@@ -2138,12 +2138,16 @@
     "media/20261226-1300-1889/slide2.jpg",
     "media/20261226-1300-1889/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Sardinia Radio Telescope",
    "db": 1889,
    "fb_post_id": "1410429232164439_122110821687577392",
    "publish_at": "2026-12-26T13:00:00+00:00",
-   "uk_time": "Sat 26 Dec 13:00"
+   "uk_time": "Sat 26 Dec 13:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-26T13:00:22.612948+00:00",
+   "claim_id": "cadede239d00",
+   "run": "51951204149"
   },
   {
    "id": "20261226-1700-1971",
