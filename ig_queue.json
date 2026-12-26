@@ -2169,12 +2169,16 @@
     "media/20261226-1700-1971/slide2.jpg",
     "media/20261226-1700-1971/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "AN/FPS-35",
    "db": 1971,
    "fb_post_id": "1410429232164439_122110824837577392",
    "publish_at": "2026-12-26T17:00:00+00:00",
-   "uk_time": "Sat 26 Dec 17:00"
+   "uk_time": "Sat 26 Dec 17:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-26T17:00:22.217655+00:00",
+   "claim_id": "c901b35249b5",
+   "run": "51979176771"
   },
   {
    "id": "20261226-2100-1508",
