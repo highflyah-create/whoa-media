@@ -2199,7 +2199,7 @@
     "media/20261226-2100-1508/slide2.jpg",
     "media/20261226-2100-1508/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Newtown Creek",
    "db": 1508,
    "fb_post_id": "1410429232164439_122110824999577392",
@@ -2210,7 +2210,10 @@
    "claim_id": "afceec264317",
    "run": "52007896260",
    "container": "17912773572395208",
-   "publish_called_at": "2026-12-26T21:00:52.096450+00:00"
+   "publish_called_at": "2026-12-26T21:00:52.096450+00:00",
+   "media_id": "17933856960479030",
+   "published_at": "2026-12-26T21:00:17.825003+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261227-0900-1511",
