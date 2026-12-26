@@ -2138,7 +2138,7 @@
     "media/20261226-1300-1889/slide2.jpg",
     "media/20261226-1300-1889/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Sardinia Radio Telescope",
    "db": 1889,
    "fb_post_id": "1410429232164439_122110821687577392",
@@ -2149,7 +2149,10 @@
    "claim_id": "cadede239d00",
    "run": "51951204149",
    "container": "17912682792395208",
-   "publish_called_at": "2026-12-26T13:00:43.624625+00:00"
+   "publish_called_at": "2026-12-26T13:00:43.624625+00:00",
+   "media_id": "18001141236025025",
+   "published_at": "2026-12-26T13:00:19.738075+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261226-1700-1971",
