@@ -2259,12 +2259,16 @@
     "media/20261227-1300-1915/slide2.jpg",
     "media/20261227-1300-1915/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Lightning",
    "db": 1915,
    "fb_post_id": "1410429232164439_122111280099577392",
    "publish_at": "2026-12-27T13:00:00+00:00",
-   "uk_time": "Sun 27 Dec 13:00"
+   "uk_time": "Sun 27 Dec 13:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-27T13:00:21.512599+00:00",
+   "claim_id": "305dd7107a34",
+   "run": "52112213015"
   },
   {
    "id": "20261227-1700-2054",
