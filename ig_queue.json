@@ -2291,12 +2291,16 @@
     "media/20261227-1700-2054/slide3.jpg",
     "media/20261227-1700-2054/slide4.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "The best secrets and hidden missions that GTA 6 doesn't tell you about",
    "db": 2054,
    "fb_post_id": "1410429232164439_122111285091577392",
    "publish_at": "2026-12-27T17:00:00+00:00",
-   "uk_time": "Sun 27 Dec 17:00"
+   "uk_time": "Sun 27 Dec 17:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-27T17:00:30.638337+00:00",
+   "claim_id": "5477034264d3",
+   "run": "52141564043"
   },
   {
    "id": "20261227-2100-1943",
