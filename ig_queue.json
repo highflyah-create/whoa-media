@@ -2259,7 +2259,7 @@
     "media/20261227-1300-1915/slide2.jpg",
     "media/20261227-1300-1915/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Lightning",
    "db": 1915,
    "fb_post_id": "1410429232164439_122111280099577392",
@@ -2270,7 +2270,10 @@
    "claim_id": "305dd7107a34",
    "run": "52112213015",
    "container": "17912915667395208",
-   "publish_called_at": "2026-12-27T13:00:41.208344+00:00"
+   "publish_called_at": "2026-12-27T13:00:41.208344+00:00",
+   "media_id": "18039489344884999",
+   "published_at": "2026-12-27T13:00:18.986744+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261227-1700-2054",
