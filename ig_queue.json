@@ -2229,12 +2229,16 @@
     "media/20261227-0900-1511/slide2.jpg",
     "media/20261227-0900-1511/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Caltha leptosepala",
    "db": 1511,
    "fb_post_id": "1410429232164439_122111279919577392",
    "publish_at": "2026-12-27T09:00:00+00:00",
-   "uk_time": "Sun 27 Dec 09:00"
+   "uk_time": "Sun 27 Dec 09:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-27T09:00:22.076175+00:00",
+   "claim_id": "5d0df2785278",
+   "run": "52084904954"
   },
   {
    "id": "20261227-1300-1915",
