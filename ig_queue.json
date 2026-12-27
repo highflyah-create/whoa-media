@@ -2291,7 +2291,7 @@
     "media/20261227-1700-2054/slide3.jpg",
     "media/20261227-1700-2054/slide4.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "The best secrets and hidden missions that GTA 6 doesn't tell you about",
    "db": 2054,
    "fb_post_id": "1410429232164439_122111285091577392",
@@ -2302,7 +2302,10 @@
    "claim_id": "5477034264d3",
    "run": "52141564043",
    "container": "17912976396395208",
-   "publish_called_at": "2026-12-27T17:00:55.844296+00:00"
+   "publish_called_at": "2026-12-27T17:00:55.844296+00:00",
+   "media_id": "18040991183668797",
+   "published_at": "2026-12-27T17:00:28.399980+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261227-2100-1943",
