@@ -2321,12 +2321,16 @@
     "media/20261227-2100-1943/slide2.jpg",
     "media/20261227-2100-1943/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Atlantic horseshoe crab",
    "db": 1943,
    "fb_post_id": "1410429232164439_122111285325577392",
    "publish_at": "2026-12-27T21:00:00+00:00",
-   "uk_time": "Sun 27 Dec 21:00"
+   "uk_time": "Sun 27 Dec 21:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-27T21:00:18.058523+00:00",
+   "claim_id": "c7f82e3fb112",
+   "run": "52170697691"
   },
   {
    "id": "20261228-0900-1581",
