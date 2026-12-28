@@ -2351,12 +2351,16 @@
     "media/20261228-0900-1581/slide2.jpg",
     "media/20261228-0900-1581/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Opuntia stricta",
    "db": 1581,
    "fb_post_id": "1410429232164439_122111590161577392",
    "publish_at": "2026-12-28T09:00:00+00:00",
-   "uk_time": "Mon 28 Dec 09:00"
+   "uk_time": "Mon 28 Dec 09:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-28T09:00:21.359682+00:00",
+   "claim_id": "4cdcf4ed5df4",
+   "run": "52261647437"
   },
   {
    "id": "20261228-1300-1952",
