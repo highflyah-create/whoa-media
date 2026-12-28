@@ -2441,7 +2441,7 @@
     "media/20261228-2100-1980/slide2.jpg",
     "media/20261228-2100-1980/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Kola Superdeep Borehole",
    "db": 1980,
    "fb_post_id": "1410429232164439_122111593989577392",
@@ -2452,7 +2452,10 @@
    "claim_id": "06de8f330af8",
    "run": "52384490784",
    "container": "17913241683395208",
-   "publish_called_at": "2026-12-28T21:01:03.984168+00:00"
+   "publish_called_at": "2026-12-28T21:01:03.984168+00:00",
+   "media_id": "17943407739127392",
+   "published_at": "2026-12-28T21:00:32.120298+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261229-0900-1993",
