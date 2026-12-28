@@ -2380,12 +2380,16 @@
     "media/20261228-1300-1952/slide2.jpg",
     "media/20261228-1300-1952/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Greater flamingo",
    "db": 1952,
    "fb_post_id": "1410429232164439_122111590317577392",
    "publish_at": "2026-12-28T13:00:00+00:00",
-   "uk_time": "Mon 28 Dec 13:00"
+   "uk_time": "Mon 28 Dec 13:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-28T13:00:26.963888+00:00",
+   "claim_id": "44cd7847cf87",
+   "run": "52300106899"
   },
   {
    "id": "20261228-1700-1979",
