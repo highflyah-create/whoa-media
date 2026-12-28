@@ -2380,7 +2380,7 @@
     "media/20261228-1300-1952/slide2.jpg",
     "media/20261228-1300-1952/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Greater flamingo",
    "db": 1952,
    "fb_post_id": "1410429232164439_122111590317577392",
@@ -2391,7 +2391,10 @@
    "claim_id": "44cd7847cf87",
    "run": "52300106899",
    "container": "17913149259395208",
-   "publish_called_at": "2026-12-28T13:00:46.635164+00:00"
+   "publish_called_at": "2026-12-28T13:00:46.635164+00:00",
+   "media_id": "18188831173425948",
+   "published_at": "2026-12-28T13:00:24.754882+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261228-1700-1979",
