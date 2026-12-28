@@ -2411,7 +2411,7 @@
     "media/20261228-1700-1979/slide2.jpg",
     "media/20261228-1700-1979/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Olkhon Island",
    "db": 1979,
    "fb_post_id": "1410429232164439_122111593827577392",
@@ -2422,7 +2422,10 @@
    "claim_id": "385ccd117498",
    "run": "52342583034",
    "container": "17913202857395208",
-   "publish_called_at": "2026-12-28T17:00:44.468051+00:00"
+   "publish_called_at": "2026-12-28T17:00:44.468051+00:00",
+   "media_id": "17921227995470709",
+   "published_at": "2026-12-28T17:00:19.961079+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261228-2100-1980",
