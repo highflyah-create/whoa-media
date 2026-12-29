@@ -2531,12 +2531,16 @@
     "media/20261229-1700-2009/slide2.jpg",
     "media/20261229-1700-2009/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Lindos",
    "db": 2009,
    "fb_post_id": "1410429232164439_122112017385577392",
    "publish_at": "2026-12-29T17:00:00+00:00",
-   "uk_time": "Tue 29 Dec 17:00"
+   "uk_time": "Tue 29 Dec 17:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-29T17:00:22.577816+00:00",
+   "claim_id": "b0935880e179",
+   "run": "52569722165"
   },
   {
    "id": "20261229-2100-2022",
