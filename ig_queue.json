@@ -2471,12 +2471,16 @@
     "media/20261229-0900-1993/slide2.jpg",
     "media/20261229-0900-1993/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Hashima Island",
    "db": 1993,
    "fb_post_id": "1410429232164439_122112009591577392",
    "publish_at": "2026-12-29T09:00:00+00:00",
-   "uk_time": "Tue 29 Dec 09:00"
+   "uk_time": "Tue 29 Dec 09:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-29T09:02:31.965342+00:00",
+   "claim_id": "dbc5092d34cf",
+   "run": "52486679360"
   },
   {
    "id": "20261229-1300-2018",
