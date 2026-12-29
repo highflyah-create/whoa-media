@@ -2501,12 +2501,16 @@
     "media/20261229-1300-2018/slide2.jpg",
     "media/20261229-1300-2018/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Crataegus monogyna",
    "db": 2018,
    "fb_post_id": "1410429232164439_122112009747577392",
    "publish_at": "2026-12-29T13:00:00+00:00",
-   "uk_time": "Tue 29 Dec 13:00"
+   "uk_time": "Tue 29 Dec 13:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-29T13:00:21.344759+00:00",
+   "claim_id": "f53e5ac2d3d5",
+   "run": "52525874381"
   },
   {
    "id": "20261229-1700-2009",
