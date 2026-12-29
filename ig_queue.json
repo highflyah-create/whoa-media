@@ -2560,12 +2560,16 @@
     "media/20261229-2100-2022/slide2.jpg",
     "media/20261229-2100-2022/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Wolf",
    "db": 2022,
    "fb_post_id": "1410429232164439_122112017565577392",
    "publish_at": "2026-12-29T21:00:00+00:00",
-   "uk_time": "Tue 29 Dec 21:00"
+   "uk_time": "Tue 29 Dec 21:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-29T21:00:32.125682+00:00",
+   "claim_id": "e31bb0118ef3",
+   "run": "52612702864"
   },
   {
    "id": "20261230-0900-2020",
