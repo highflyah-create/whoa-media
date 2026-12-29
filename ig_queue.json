@@ -2531,7 +2531,7 @@
     "media/20261229-1700-2009/slide2.jpg",
     "media/20261229-1700-2009/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Lindos",
    "db": 2009,
    "fb_post_id": "1410429232164439_122112017385577392",
@@ -2542,7 +2542,10 @@
    "claim_id": "b0935880e179",
    "run": "52569722165",
    "container": "17913440406395208",
-   "publish_called_at": "2026-12-29T17:00:44.573503+00:00"
+   "publish_called_at": "2026-12-29T17:00:44.573503+00:00",
+   "media_id": "18149701312508926",
+   "published_at": "2026-12-29T17:00:20.962243+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261229-2100-2022",
