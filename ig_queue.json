@@ -2620,7 +2620,7 @@
     "media/20261230-1300-2088/slide2.jpg",
     "media/20261230-1300-2088/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Ngorongoro Conservation Area",
    "db": 2088,
    "fb_post_id": "1410429232164439_122112325143577392",
@@ -2631,7 +2631,10 @@
    "claim_id": "947c99220499",
    "run": "52755094956",
    "container": "17913604722395208",
-   "publish_called_at": "2026-12-30T13:01:04.592723+00:00"
+   "publish_called_at": "2026-12-30T13:01:04.592723+00:00",
+   "media_id": "18142203373660169",
+   "published_at": "2026-12-30T13:00:30.973487+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261230-1700-2077",
