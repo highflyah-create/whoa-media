@@ -2651,7 +2651,7 @@
     "media/20261230-1700-2077/slide2.jpg",
     "media/20261230-1700-2077/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Houseboat",
    "db": 2077,
    "fb_post_id": "1410429232164439_122112328581577392",
@@ -2662,7 +2662,10 @@
    "claim_id": "4955872c9892",
    "run": "52797470422",
    "container": "17913653604395208",
-   "publish_called_at": "2026-12-30T17:01:07.369536+00:00"
+   "publish_called_at": "2026-12-30T17:01:07.369536+00:00",
+   "media_id": "18197858950404512",
+   "published_at": "2026-12-30T17:00:35.367472+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261230-2100-2082",
