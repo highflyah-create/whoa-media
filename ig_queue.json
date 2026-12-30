@@ -2681,12 +2681,16 @@
     "media/20261230-2100-2082/slide2.jpg",
     "media/20261230-2100-2082/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "High-heeled shoe",
    "db": 2082,
    "fb_post_id": "1410429232164439_122112328737577392",
    "publish_at": "2026-12-30T21:00:00+00:00",
-   "uk_time": "Wed 30 Dec 21:00"
+   "uk_time": "Wed 30 Dec 21:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-30T21:00:22.227163+00:00",
+   "claim_id": "592034f459aa",
+   "run": "52838896440"
   },
   {
    "id": "20261231-0900-2131",
