@@ -2591,7 +2591,7 @@
     "media/20261230-0900-2020/slide2.jpg",
     "media/20261230-0900-2020/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Rosa rugosa",
    "db": 2020,
    "fb_post_id": "1410429232164439_122112324903577392",
@@ -2602,7 +2602,10 @@
    "claim_id": "f416fab17dc6",
    "run": "52716751884",
    "container": "17913570345395208",
-   "publish_called_at": "2026-12-30T09:00:52.903267+00:00"
+   "publish_called_at": "2026-12-30T09:00:52.903267+00:00",
+   "media_id": "18023681309993492",
+   "published_at": "2026-12-30T09:00:17.696524+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261230-1300-2088",
