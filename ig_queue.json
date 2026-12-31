@@ -2711,7 +2711,7 @@
     "media/20261231-0900-2131/slide2.jpg",
     "media/20261231-0900-2131/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Convolvulus sepium",
    "db": 2131,
    "fb_post_id": "1410429232164439_122112602067577392",
@@ -2722,7 +2722,10 @@
    "claim_id": "c35551fabd59",
    "run": "52935724583",
    "container": "17913786564395208",
-   "publish_called_at": "2026-12-31T09:00:43.358326+00:00"
+   "publish_called_at": "2026-12-31T09:00:43.358326+00:00",
+   "media_id": "17997411938861733",
+   "published_at": "2026-12-31T09:00:20.622998+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261231-1300-2134",
