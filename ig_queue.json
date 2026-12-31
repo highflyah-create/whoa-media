@@ -2773,12 +2773,16 @@
     "media/20261231-1700-2158/slide3.jpg",
     "media/20261231-1700-2158/slide4.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
    "db": 2158,
    "fb_post_id": "1410429232164439_122112604821577392",
    "publish_at": "2026-12-31T17:00:00+00:00",
-   "uk_time": "Thu 31 Dec 17:00"
+   "uk_time": "Thu 31 Dec 17:00",
+   "claimed_by": "github",
+   "claimed_at": "2026-12-31T17:00:19.782327+00:00",
+   "claim_id": "32aa966b4163",
+   "run": "53004288124"
   }
  ],
  "bank": [],
