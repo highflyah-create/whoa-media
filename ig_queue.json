@@ -2740,7 +2740,7 @@
     "media/20261231-1300-2134/slide2.jpg",
     "media/20261231-1300-2134/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Armillaria mellea",
    "db": 2134,
    "fb_post_id": "1410429232164439_122112604629577392",
@@ -2751,7 +2751,10 @@
    "claim_id": "f95ce9115cda",
    "run": "52969049559",
    "container": "17913833937395208",
-   "publish_called_at": "2026-12-31T13:00:40.396231+00:00"
+   "publish_called_at": "2026-12-31T13:00:40.396231+00:00",
+   "media_id": "18125536927752520",
+   "published_at": "2026-12-31T13:00:19.408520+00:00",
+   "published_by": "github"
   },
   {
    "id": "20261231-1700-2158",
