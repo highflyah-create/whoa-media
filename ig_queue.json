@@ -2839,12 +2839,16 @@
     "media/20270102-1700-2237/slide2.jpg",
     "media/20270102-1700-2237/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Common raven",
    "db": 2237,
    "fb_post_id": "1410429232164439_122113405767577392",
    "publish_at": "2027-01-02T17:00:00+00:00",
-   "uk_time": "Sat 02 Jan 17:00"
+   "uk_time": "Sat 02 Jan 17:00",
+   "claimed_by": "github",
+   "claimed_at": "2027-01-02T17:00:18.983120+00:00",
+   "claim_id": "a72b3aaa0899",
+   "run": "53328551635"
   },
   {
    "id": "20270102-2100-2251",
