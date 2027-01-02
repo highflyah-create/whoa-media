@@ -2967,7 +2967,76 @@
    "uk_time": "Mon 04 Jan 09:00"
   }
  ],
- "bank": [],
+ "bank": [
+  {
+   "id": "bank-2318",
+   "caption": "A well-equipped Porsche 924 could cost twice a Nissan 280ZX.\n\nThe Nissan was considerably more powerful, and the Porsche's engine family also powered a VW van.\n\nIs a 924 still a proper Porsche? 👇\n\n#Porsche #Engineering #Cars #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2318/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2318/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2318/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-2318/slide1.jpg",
+    "media/bank-2318/slide2.jpg",
+    "media/bank-2318/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Porsche 924",
+   "db": 2318
+  },
+  {
+   "id": "bank-2321",
+   "caption": "V838 Monocerotis briefly became one of the largest known stars.\n\nIt was barely remarked on until a huge outburst was spotted in early 2002.\n\nWould you watch a star swallow another? 👇\n\n#V838Monocerotis #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2321/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2321/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2321/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-2321/slide1.jpg",
+    "media/bank-2321/slide2.jpg",
+    "media/bank-2321/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "V838 Monocerotis",
+   "db": 2321
+  },
+  {
+   "id": "bank-2325",
+   "caption": "Hekla left Iceland's biggest ash layers since the last ice age.\n\nNo wonder stories spread across Europe that this volcano was the way into Hell.\n\nWould you dare to climb Hell's gateway? 👇\n\n#Hekla #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2325/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2325/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2325/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-2325/slide1.jpg",
+    "media/bank-2325/slide2.jpg",
+    "media/bank-2325/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Hekla",
+   "db": 2325
+  },
+  {
+   "id": "bank-2327",
+   "caption": "New US rules in 1974 effectively banned the Citroën SM.\n\nA shame, because it mixed comfort, sharp handling and braking like no other car of its time.\n\nWould you drive a Citroën SM? 👇\n\n#Engineering #Cars #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2327/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2327/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2327/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-2327/slide1.jpg",
+    "media/bank-2327/slide2.jpg",
+    "media/bank-2327/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Citroën SM",
+   "db": 2327
+  }
+ ],
  "times": [
   "09:00",
   "13:00",
