@@ -2808,12 +2808,16 @@
     "media/20270102-0900-2227/slide2.jpg",
     "media/20270102-0900-2227/slide3.jpg"
    ],
-   "status": "pending",
+   "status": "publishing",
    "title": "Pioneer 10",
    "db": 2227,
    "fb_post_id": "1410429232164439_122113253883577392",
    "publish_at": "2027-01-02T09:00:00+00:00",
-   "uk_time": "Sat 02 Jan 09:00"
+   "uk_time": "Sat 02 Jan 09:00",
+   "claimed_by": "github",
+   "claimed_at": "2027-01-02T09:00:17.559612+00:00",
+   "claim_id": "de992390324b",
+   "run": "53275465448"
   }
  ],
  "bank": [],
