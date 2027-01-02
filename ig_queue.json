@@ -2947,7 +2947,42 @@
    "uk_time": "Sun 03 Jan 21:00"
   }
  ],
- "bank": [],
+ "bank": [
+  {
+   "id": "bank-2306",
+   "caption": "Cobras were shipped to America unpainted and fitted with engines there.\n\nSqueezing in a wide V8 even meant moving the first car's steering box outward.\n\nWould you still drive this flop? 👇\n\n#Cobra #Engineering #Cars #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2306/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2306/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2306/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-2306/slide1.jpg",
+    "media/bank-2306/slide2.jpg",
+    "media/bank-2306/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "AC Cobra",
+   "db": 2306
+  },
+  {
+   "id": "bank-2309",
+   "caption": "The bearded vulture's stomach acid is estimated at around pH 1.\n\nThat's one serious stomach for a bird that specialises in eating bones.\n\nDid you know a bird could live on bones? 👇\n\n#BeardedVulture #WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2309/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2309/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2309/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-2309/slide1.jpg",
+    "media/bank-2309/slide2.jpg",
+    "media/bank-2309/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Bearded vulture",
+   "db": 2309
+  }
+ ],
  "times": [
   "09:00",
   "13:00",
