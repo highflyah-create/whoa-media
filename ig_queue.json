@@ -2808,7 +2808,7 @@
     "media/20270102-0900-2227/slide2.jpg",
     "media/20270102-0900-2227/slide3.jpg"
    ],
-   "status": "publishing",
+   "status": "published",
    "title": "Pioneer 10",
    "db": 2227,
    "fb_post_id": "1410429232164439_122113253883577392",
@@ -2819,7 +2819,10 @@
    "claim_id": "de992390324b",
    "run": "53275465448",
    "container": "17914327584395208",
-   "publish_called_at": "2027-01-02T09:00:40.226564+00:00"
+   "publish_called_at": "2027-01-02T09:00:40.226564+00:00",
+   "media_id": "18000179949114883",
+   "published_at": "2027-01-02T09:00:14.455093+00:00",
+   "published_by": "github"
   }
  ],
  "bank": [],
