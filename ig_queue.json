@@ -2905,7 +2905,42 @@
    "uk_time": "Sun 03 Jan 13:00"
   }
  ],
- "bank": [],
+ "bank": [
+  {
+   "id": "bank-2259",
+   "caption": "A pilot giggled when he first saw a photo of it.\n\nThe RAF officer thought it clearly could not fly. He went on to fly it as an exchange officer.\n\nWould you trust a computer system to steady you? 👇\n\n#Engineering #Machines #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2259/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2259/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2259/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-2259/slide1.jpg",
+    "media/bank-2259/slide2.jpg",
+    "media/bank-2259/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Lockheed F-117 Nighthawk",
+   "db": 2259
+  },
+  {
+   "id": "bank-2269",
+   "caption": "This bird never chooses to settle on the ground.\n\nDown there it would be open to accidents and predators, so some stay airborne for most of the year.\n\nWhat could you do for 10 months straight? 👇\n\n#WeirdFacts #MindBlown #DidYouKnow #Facts",
+   "images": [
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2269/slide1.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2269/slide2.jpg",
+    "https://raw.githubusercontent.com/highflyah-create/whoa-media/main/media/bank-2269/slide3.jpg"
+   ],
+   "paths": [
+    "media/bank-2269/slide1.jpg",
+    "media/bank-2269/slide2.jpg",
+    "media/bank-2269/slide3.jpg"
+   ],
+   "status": "bank",
+   "title": "Common swift",
+   "db": 2269
+  }
+ ],
  "times": [
   "09:00",
   "13:00",
